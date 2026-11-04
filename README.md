@@ -90,6 +90,7 @@ Each type in `vocabularies.yml` names one of these layouts:
 | `guide` | guidance, strategy | A front page, then pages with the side navigation. |
 | `steps` | method | The pages as numbered steps, in order, with previous and next links. |
 | `tool` | resource, product | What it is, its version, who owns it, and its `links`. |
+| `generic` | none yet | One free-form page, laid out as any other page of the site is, for what the other layouts do not fit. |
 | `media` | blog | What it covers, who writes it and a link to read it. |
 
 An `external` entry has no page, so its layout is not used, except for a tool
@@ -108,6 +109,7 @@ Markdown pages. Each page starts with front matter giving at least its
 | `policy` | `index` only. The page has one `##` section for each part of the policy, in order, shown as expandable sections. | `content/example-byod-mobiles-policy` |
 | `guide` | `index`, and `navigation`: groups of pages, each with a `title`, nested with `pages`. | `content/example-markdown-guide`, which also shows every kind of Markdown the site renders |
 | `steps` | `index`, and `steps`: the pages in order, numbered in that order. Any `navigation` groups are reference pages outside the numbered steps. | `content/incident-reviews` |
+| `generic` | `index` only: the page's whole content. Any other page in the directory is not used. | none yet |
 
 
 ## Licence

@@ -20,7 +20,7 @@ from jsonschema import Draft202012Validator
 ROOT = Path(__file__).resolve().parent.parent
 # Groups first: each type's group is checked against them.
 VOCABULARY_NAMES = ("groups", "types", "scope", "professions", "tags")
-LAYOUTS = ("requirements", "policy", "guide", "steps", "tool", "media")
+LAYOUTS = ("requirements", "policy", "guide", "steps", "tool", "generic", "media")
 
 
 def load_yaml(path: Path, errors: list[str]):
