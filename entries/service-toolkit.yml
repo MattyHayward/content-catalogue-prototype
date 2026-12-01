@@ -6,9 +6,10 @@ long_description: >-
   throughout delivery, from the Service Standard and Service Manual to the
   GOV.UK Design System, GOV.UK Notify, GOV.UK Pay and other common components.
 type: resource
+groups: [tools]
 scope: public-sector
-tags: [service-design, accessibility, design]
-professions: [product-and-delivery, user-centred-design, engineering]
+tags: [accessibility, design, service-design]
+professions: [engineering]
 owner:
   organisation: Government Digital Service
 applies_to: Service teams across government, at any stage of delivery.

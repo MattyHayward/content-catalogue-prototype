@@ -1,0 +1,21 @@
+id: digital-data-and-technology-playbook
+title: The Digital, Data and Technology Playbook
+short_description: This document sets out key policies and guidance for how digital projects and programmes are assessed, procured and delivered.
+long_description: >-
+  It covers how government plans, buys and delivers digital, data and
+  technology products and services, including preventing legacy IT, working
+  with suppliers and getting value for money. Central government applies it on
+  a comply-or-explain basis.
+type: guidance
+groups: [rules, methods]
+scope: government
+tags: [legacy, procurement, strategy]
+professions: [architecture, engineering, it-operations]
+owner:
+  organisation: Digital, Data and Technology Profession
+applies_to: Central government departments and their arm's-length bodies, on a comply-or-explain basis.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/the-digital-data-and-technology-playbook/the-digital-data-and-technology-playbook-html
+related: [legacy-it-commercial-and-supplier-management]

@@ -10,7 +10,7 @@ type: blog
 primary: true
 scope: government
 tags: [accessibility, service-design]
-professions: [user-centred-design, engineering, product-and-delivery]
+professions: [engineering]
 owner:
   organisation: Government Digital Service
 applies_to: Anyone designing, building or testing public services who wants to make them accessible.

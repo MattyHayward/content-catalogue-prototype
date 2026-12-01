@@ -7,9 +7,10 @@ long_description: >-
   them consistent. It is mainly for teams in the GOV.UK programme rather than
   service teams elsewhere in government.
 type: resource
+groups: [tools]
 scope: government
-tags: [service-design, accessibility, design]
-professions: [user-centred-design, engineering]
+tags: [accessibility, design, service-design]
+professions: [engineering]
 owner:
   organisation: Government Digital Service
 applies_to: Teams in the GOV.UK programme working on GOV.UK's public pages and publishing applications.

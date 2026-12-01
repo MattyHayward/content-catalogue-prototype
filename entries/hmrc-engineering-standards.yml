@@ -6,8 +6,9 @@ long_description: >-
   when building and running digital services. It is published openly so that
   others can learn from HMRC's approach.
 type: standard
+groups: [rules]
 scope: organisation
-tags: [software-development, devops, security]
+tags: [devops, security, software-development]
 professions: [engineering, it-operations]
 owner:
   organisation: HM Revenue & Customs

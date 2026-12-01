@@ -7,9 +7,10 @@ long_description: >-
   by the Government Digital and Data profession team and updated as they learn
   from working with professional communities.
 type: guidance
+groups: [methods]
 scope: public-sector
 tags: [communities]
-professions: [architecture, engineering, it-operations, data, cyber-security, product-and-delivery, user-centred-design]
+professions: [architecture, engineering, it-operations]
 owner:
   organisation: Government Digital Service
 applies_to: Community managers and members of communities of practice in the public sector.

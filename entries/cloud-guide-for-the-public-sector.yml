@@ -1,0 +1,21 @@
+id: cloud-guide-for-the-public-sector
+title: Cloud guide for the public sector
+short_description: Guidance on migrating to and using cloud in the public sector.
+long_description: >-
+  Written by the heads of the government's digital and commercial functions,
+  it covers how commercial, technical and delivery teams can work together to
+  buy, migrate to and use cloud well. Topics include offshoring and data
+  residency, security, people and skills, and getting value for money.
+type: guidance
+groups: [methods]
+scope: public-sector
+tags: [cloud, hosting, procurement, security]
+professions: [architecture, engineering, it-operations]
+owner:
+  organisation: Government Digital Service
+applies_to: Public sector organisations, and their commercial, technical and delivery teams, planning or using cloud.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/cloud-guide-for-the-public-sector/cloud-guide-for-the-public-sector
+related: [cloud-first-policy]

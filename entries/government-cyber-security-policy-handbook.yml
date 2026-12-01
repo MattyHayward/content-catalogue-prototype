@@ -1,0 +1,21 @@
+id: government-cyber-security-policy-handbook
+title: Government Cyber Security Policy Handbook
+short_description: Supports departments to build capabilities that meet the requirements of the Cyber Assessment Framework (CAF)
+long_description: >-
+  It draws together government policy, technical guidance and available
+  toolsets, and structures them in the language of the CAF, to help
+  departments meet the expectations of Government Functional Standard GovS
+  007: Security.
+type: policy
+groups: [rules, methods]
+scope: government
+tags: [security]
+professions: [architecture, engineering, it-operations]
+owner:
+  organisation: Government Cyber Unit
+applies_to: Government departments, and their security and technology teams.
+source:
+  type: external
+  name: Government Security
+  path: https://www.security.gov.uk/policy-and-guidance/government-cyber-security-policy-handbook/
+related: [cyber-assessment-framework, cyber-security-standard]

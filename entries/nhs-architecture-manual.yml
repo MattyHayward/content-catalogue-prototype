@@ -1,0 +1,19 @@
+id: nhs-architecture-manual
+title: NHS Architecture manual
+short_description: Use the architecture manual to build consistent, usable NHS services that put people first
+long_description: >-
+  Maintained by NHS England's architecture manual team, it includes the
+  Solution Architecture Framework for solution architects, governance through
+  the Technical Review Group, and other information for architects.
+type: guidance
+groups: [methods]
+scope: organisation
+tags: [api, cloud, data, strategy]
+professions: [architecture]
+owner:
+  organisation: NHS England
+applies_to: Architects designing digital services for NHS England.
+source:
+  type: external
+  name: NHS England
+  path: https://architecture.digital.nhs.uk/

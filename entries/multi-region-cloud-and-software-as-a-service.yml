@@ -7,13 +7,14 @@ long_description: >-
   confirms that OFFICIAL data can be held overseas where legal protections and
   security controls are adequate.
 type: guidance
+groups: [methods]
 scope: public-sector
-tags: [cloud, hosting, security, data]
-professions: [architecture, it-operations, cyber-security, data]
+tags: [cloud, data, hosting, security]
+professions: [architecture, engineering, it-operations]
 owner:
   organisation: Government Digital Service
 applies_to: Public sector organisations considering cloud or software-as-a-service hosted outside the UK.
 source:
   type: external
   name: GOV.UK
-  path: https://www.gov.uk/government/publications/multi-region-cloud-and-software-as-a-service
+  path: https://www.gov.uk/government/publications/multi-region-cloud-and-software-as-a-service/multi-region-cloud-and-software-as-a-service-html

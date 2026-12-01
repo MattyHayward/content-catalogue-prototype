@@ -1,0 +1,20 @@
+id: ncsc-early-warning
+title: NCSC Early Warning
+short_description: Free malicious activity notifications from the NCSC for UK organisations.
+long_description: >-
+  Organisations register their IP addresses and get email alerts tailored to
+  the cyber threats affecting them, giving a basic layer of cyber security.
+  Signing up takes about 5 minutes with a MyNCSC account.
+type: product
+groups: [tools]
+scope: public-sector
+tags: [incident-management, monitoring, security]
+professions: [engineering, it-operations]
+owner:
+  organisation: National Cyber Security Centre
+applies_to: Any organisation based in the UK.
+source:
+  type: external
+  name: National Cyber Security Centre
+  path: https://www.ncsc.gov.uk/section/active-cyber-defence/early-warning
+related: [vulnerability-management]

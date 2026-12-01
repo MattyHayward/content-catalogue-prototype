@@ -6,10 +6,11 @@ long_description: >-
   their identity once, rather than repeating checks for each service. Service
   teams integrate with it using OpenID Connect.
 type: product
+groups: [tools]
 primary: true
 scope: government
-tags: [security, service-design, open-standards, identity]
-professions: [engineering, architecture, product-and-delivery, cyber-security]
+tags: [identity, open-standards, security, service-design]
+professions: [architecture, engineering]
 owner:
   organisation: Government Digital Service
 applies_to: Central government services that need users to sign in or prove their identity.

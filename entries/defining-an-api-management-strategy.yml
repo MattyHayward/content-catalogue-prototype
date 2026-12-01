@@ -1,0 +1,20 @@
+id: defining-an-api-management-strategy
+title: Defining an API management strategy
+short_description: Reduce development overhead and time to deployment by standardising how teams design, launch and manage APIs in your organisation.
+long_description: >-
+  It sets out the areas to consider when deciding how to manage APIs, and the
+  principles of an API management strategy, starting with building foundations
+  early by using an API gateway.
+type: guidance
+groups: [methods]
+scope: public-sector
+tags: [api]
+professions: [architecture, engineering]
+owner:
+  organisation: Government Digital Service
+applies_to: Teams and organisations that build or manage APIs.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/guidance/defining-an-api-management-strategy
+related: [api-technical-and-data-standards]

@@ -8,14 +8,15 @@ long_description: >-
   outcomes and procuring for growth, and committing to transparency. It is the
   starting point for the roadmap for modern digital government.
 type: strategy
+groups: [rules]
 primary: true
 scope: public-sector
-tags: [strategy, ai, data, procurement]
-professions: [architecture, engineering, data, product-and-delivery, it-operations]
+tags: [ai, data, procurement, strategy]
+professions: [architecture, engineering, it-operations]
 owner:
   organisation: Government Digital Service
 applies_to: Leaders and teams across the public sector planning digital, data and technology work.
 source:
   type: external
   name: GOV.UK
-  path: https://www.gov.uk/government/publications/a-blueprint-for-modern-digital-government
+  path: https://www.gov.uk/government/publications/a-blueprint-for-modern-digital-government/a-blueprint-for-modern-digital-government-html

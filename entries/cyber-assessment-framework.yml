@@ -1,0 +1,21 @@
+id: cyber-assessment-framework
+title: Cyber Assessment Framework
+short_description: The CAF is a collection of cyber security guidance for organisations that play a vital role in the day-to-day life of the UK, with a focus on essential functions.
+long_description: >-
+  The CAF is the UK's approach to assessing and improving cyber resilience. It
+  gives a common structure for judging whether an organisation is managing
+  cyber risk to its essential functions appropriately, and where it needs to
+  improve. Government organisations are assessed against it through GovAssure.
+type: standard
+groups: [rules, tools, methods]
+scope: public-sector
+tags: [governance-and-assurance, incident-management, security]
+professions: [architecture, it-operations]
+owner:
+  organisation: National Cyber Security Centre
+applies_to: Organisations that support essential services or are critical to the UK, including government.
+source:
+  type: external
+  name: National Cyber Security Centre
+  path: https://www.ncsc.gov.uk/collection/cyber-assessment-framework
+related: [govassure, caf-for-local-government, government-cyber-security-policy-handbook]

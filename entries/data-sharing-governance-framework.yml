@@ -1,0 +1,19 @@
+id: data-sharing-governance-framework
+title: Data Sharing Governance Framework
+short_description: This document provides guidance on how to make data sharing more efficient in government departments and agencies.
+long_description: >-
+  It tackles the non-technical barriers to sharing data in the public sector,
+  such as organisations not treating data sharing as a strategic priority and
+  a lack of alignment between them, in support of the National Data Strategy.
+type: guidance
+groups: [tools]
+scope: government
+tags: [data, governance-and-assurance]
+professions: [architecture]
+owner:
+  organisation: Government Digital Service
+applies_to: Government departments and agencies that share data with each other.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/data-sharing-governance-framework/data-sharing-governance-framework

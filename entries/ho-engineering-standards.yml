@@ -7,8 +7,9 @@ long_description: >-
   security, observability and continuous delivery. They are published openly
   so teams elsewhere can learn from them.
 type: standard
+groups: [rules]
 scope: organisation
-tags: [software-development, devops, security, monitoring]
+tags: [devops, monitoring, security, software-development]
 professions: [engineering, it-operations]
 owner:
   organisation: Home Office

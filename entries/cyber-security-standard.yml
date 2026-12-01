@@ -8,10 +8,11 @@ long_description: >-
   links to the NCSC Cyber Assessment Framework, and to GovAssure for assuring
   critical systems.
 type: standard
+groups: [rules]
 primary: true
 scope: public-sector
-tags: [security, incident-management]
-professions: [cyber-security, architecture, it-operations, engineering]
+tags: [incident-management, security]
+professions: [architecture, engineering, it-operations]
 owner:
   organisation: Government Cyber Unit
 applies_to: Government departments and their arm's-length bodies, which are expected to meet it.

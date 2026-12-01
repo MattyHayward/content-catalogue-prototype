@@ -8,9 +8,10 @@ long_description: >-
   links, lists, tables, callouts, code, images and the little HTML that is
   allowed, each shown as it appears on the site.
 type: guidance
+groups: [methods]
 scope: public-sector
-tags: [software-development, design]
-professions: [engineering, architecture, it-operations]
+tags: [design, software-development]
+professions: [architecture, engineering, it-operations]
 owner:
   organisation: Government Digital Service
   team: Technology Excellence
@@ -19,4 +20,4 @@ source:
   type: hosted
   name: tech.gov.uk
   path: content/example-markdown-guide
-related: [incident-reviews]
+related: [example-incident-reviews]

@@ -7,9 +7,10 @@ long_description: >-
   FinOps, AI and machine learning, quantum computing and software engineering.
   You need a civil service or public sector work email to register.
 type: resource
+groups: [tools]
 scope: government
-tags: [cloud, security, data, ai, software-development, careers]
-professions: [architecture, engineering, it-operations, data, cyber-security]
+tags: [ai, careers, cloud, data, security, software-development]
+professions: [architecture, engineering, it-operations]
 owner:
   organisation: Government Digital Service
 applies_to: Civil servants and public sector staff building technical skills, who register with a work email.

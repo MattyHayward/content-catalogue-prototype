@@ -1,0 +1,21 @@
+id: digital-service-security
+title: Digital Service Security
+short_description: Designing, building and operating digital services to deter cyber attack.
+long_description: >-
+  Digital services give access to things of real value, which makes them a
+  prime target for cyber attack. The guidance helps the teams that design,
+  build and run them, from online banking to applying for a passport, protect
+  them and the people who use them.
+type: guidance
+groups: [rules]
+scope: public-sector
+tags: [security, service-design]
+professions: [architecture, engineering]
+owner:
+  organisation: National Cyber Security Centre
+applies_to: Teams designing, building and running digital services.
+source:
+  type: external
+  name: National Cyber Security Centre
+  path: https://www.ncsc.gov.uk/collection/digital-service-security
+related: [secure-by-design]

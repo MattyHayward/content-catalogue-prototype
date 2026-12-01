@@ -1,0 +1,20 @@
+id: alphagov-github
+title: GDS Product Group on GitHub
+short_description: The code GDS publishes in the open, across more than 1,400 repositories
+long_description: >-
+  The alphagov organisation holds the source code of GDS products and
+  services, including the GOV.UK Design System, GOV.UK Frontend and the GDS
+  Way, along with GOV.UK's developer documentation and the forum where GOV.UK
+  staff discuss technical decisions.
+type: resource
+groups: [tools, methods]
+scope: organisation
+tags: [open-source, software-development]
+professions: [engineering]
+owner:
+  organisation: Government Digital Service
+applies_to: Engineers who want to reuse, learn from or contribute to GDS code.
+source:
+  type: external
+  name: GitHub
+  path: https://github.com/alphagov

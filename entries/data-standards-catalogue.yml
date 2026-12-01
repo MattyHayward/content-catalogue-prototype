@@ -1,0 +1,21 @@
+id: data-standards-catalogue
+title: Data Standards Catalogue
+short_description: The data standards the Data Standards Authority has endorsed for government, or is reviewing
+long_description: >-
+  Each standard is listed with its tags, its status, such as endorsed or in
+  review, and when it was last updated, from the Algorithmic Transparency
+  Recording Standard to a common format for CSV files. It also links to
+  external standards catalogues.
+type: standard
+groups: [tools]
+scope: public-sector
+tags: [api, data, open-standards]
+professions: [architecture, engineering]
+owner:
+  organisation: Government Digital Service
+applies_to: Public sector teams choosing standards for sharing, publishing or exchanging data.
+source:
+  type: external
+  name: Data Standards Authority
+  path: https://alphagov.github.io/data-standards-authority/standards/
+related: [data-standards-authority]

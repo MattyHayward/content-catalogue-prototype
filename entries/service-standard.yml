@@ -8,10 +8,11 @@ long_description: >-
   service. Central government services are assessed against it as they move
   through alpha, beta and live.
 type: standard
+groups: [rules, methods]
 primary: true
 scope: public-sector
-tags: [service-design, accessibility, open-source, open-standards, security]
-professions: [product-and-delivery, user-centred-design, engineering, architecture, it-operations, data]
+tags: [accessibility, open-source, open-standards, security, service-design]
+professions: [architecture, engineering, it-operations]
 owner:
   organisation: Government Digital Service
 applies_to: Teams building and running government services, which are assessed against it.

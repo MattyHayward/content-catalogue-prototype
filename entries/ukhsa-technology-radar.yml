@@ -1,0 +1,19 @@
+id: ukhsa-technology-radar
+title: UKHSA Technology Radar
+short_description: The languages and frameworks approved for developing technology solutions at UKHSA
+long_description: >-
+  It says how strongly each language or framework is required, recommended or
+  ruled out, using terms adapted from RFC 2119, such as MUST, SHOULD and MUST
+  NOT.
+type: standard
+groups: [tools]
+scope: organisation
+tags: [open-source, software-development]
+professions: [architecture, engineering]
+owner:
+  organisation: UK Health Security Agency
+applies_to: Teams developing technology solutions for UKHSA.
+source:
+  type: external
+  name: UK Health Security Agency
+  path: https://ukhsa-collaboration.github.io/standards-org/tech-radar/

@@ -8,9 +8,10 @@ long_description: >-
   and suppliers deliver work that aligns with government policy and good
   practice.
 type: guidance
+groups: [methods]
 scope: organisation
-tags: [cloud, software-development, data, accessibility, legacy]
-professions: [engineering, architecture, it-operations, product-and-delivery, data]
+tags: [accessibility, cloud, data, legacy, software-development]
+professions: [architecture, engineering, it-operations]
 owner:
   organisation: Cabinet Office
 applies_to: Cabinet Office staff and suppliers working on digital projects.

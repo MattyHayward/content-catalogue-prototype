@@ -1,0 +1,22 @@
+id: ai-technology-enablement
+title: AI Technology Enablement
+short_description: Guidance and tools to help government teams govern, assure and put AI into practice, as a work in progress
+long_description: >-
+  It brings together an AI risk management toolkit, an interactive navigator
+  for the AI Assurance Questionnaire and a reference operating model for
+  governing AI across the UK public sector. Guidance on AI strategy,
+  governance, use cases, ethics and implementation frameworks is being added,
+  as the section is under active development.
+type: resource
+groups: [tools, methods]
+scope: public-sector
+tags: [ai, governance-and-assurance, strategy]
+professions: [architecture, engineering, it-operations]
+owner:
+  organisation: Government Digital Service
+applies_to: Public sector teams planning, governing or assuring their use of AI.
+source:
+  type: external
+  name: Government Digital Service
+  path: https://architecture.cddo.cabinetoffice.gov.uk/psai-tech/index.html
+related: [enterprise-architecture-resources]

@@ -1,0 +1,20 @@
+id: localgov-digital-resources
+title: LocalGov Digital resources
+short_description: Resources made by LocalGov Digital practitioners, and others' resources they find useful
+long_description: >-
+  It shares the results of practitioners collaborating across local
+  government, such as a content standard and examples of local government
+  design systems, and points to useful resources others have made, such as the
+  Local Government Digital Standard.
+type: resource
+groups: [tools]
+scope: public-sector
+tags: [communities, service-design]
+owner:
+  organisation: LocalGov Digital
+applies_to: People working in, or with, local government digital teams.
+source:
+  type: external
+  name: LocalGov Digital
+  path: https://localgov.digital/resources/
+related: [local-digital]

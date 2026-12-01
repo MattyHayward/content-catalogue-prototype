@@ -7,10 +7,11 @@ long_description: >-
   operational practices that help a service succeed. Each part links back to
   the Service Standard points it helps teams meet.
 type: guidance
+groups: [rules, tools, methods]
 primary: true
 scope: public-sector
-tags: [service-design, software-development, devops, accessibility]
-professions: [product-and-delivery, user-centred-design, engineering, it-operations]
+tags: [accessibility, devops, service-design, software-development]
+professions: [engineering, it-operations]
 owner:
   organisation: Government Digital Service
 applies_to: Teams researching, designing, building and running government services.

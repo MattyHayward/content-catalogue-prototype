@@ -8,8 +8,9 @@ long_description: >-
   reduce duplication and help organisations make interoperable, well-informed
   technology investments.
 type: resource
+groups: [tools, methods]
 scope: government
-tags: [strategy, ai]
+tags: [ai, strategy]
 professions: [architecture]
 owner:
   organisation: Government Digital Service

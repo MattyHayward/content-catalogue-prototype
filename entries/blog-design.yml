@@ -8,11 +8,10 @@ long_description: >-
 type: blog
 scope: government
 tags: [service-design, accessibility, communities, design]
-professions: [user-centred-design]
 owner:
   organisation: Government Digital Service
 applies_to: Designers and researchers working on public services, from local to central government.
 source:
   type: external
-  name: Government Digital Service
+  name: GOV.UK Blogs
   path: https://designnotes.blog.gov.uk/

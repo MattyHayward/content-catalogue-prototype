@@ -6,9 +6,10 @@ long_description: >-
   ways of working for digital, data and technology teams across the
   department.
 type: resource
+groups: [tools]
 scope: organisation
-tags: [service-design, accessibility, design]
-professions: [product-and-delivery, user-centred-design, engineering]
+tags: [accessibility, design, service-design]
+professions: [engineering]
 owner:
   organisation: Department for Education
 applies_to: Digital, data and technology teams and suppliers working on DfE services.

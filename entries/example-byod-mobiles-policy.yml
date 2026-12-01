@@ -9,9 +9,10 @@ long_description: >-
   phones and tablets to access, process or store limited, lower-risk corporate
   data under a BYOD model.
 type: policy
+groups: [rules]
 scope: government
 tags: [security]
-professions: [cyber-security, it-operations, architecture]
+professions: [architecture, it-operations]
 owner:
   organisation: Government Cyber Unit
 applies_to: Government departments and their arm's-length bodies.

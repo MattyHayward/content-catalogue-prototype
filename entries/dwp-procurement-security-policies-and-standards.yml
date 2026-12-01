@@ -1,0 +1,20 @@
+id: dwp-procurement-security-policies-and-standards
+title: "DWP procurement: security policies and standards"
+short_description: These apply to DWP suppliers and contractors where explicitly stated in the security schedule of the contract.
+long_description: >-
+  DWP publishes its security policies and standards, from acceptable use, AI
+  and cloud computing security to cryptographic key management and data
+  obfuscation, to inform its invitations to tender and contracts. They apply
+  to DWP's suppliers only, not to other departments or their bodies.
+type: policy
+groups: [rules, methods]
+scope: organisation
+tags: [procurement, security]
+professions: [architecture, it-operations]
+owner:
+  organisation: Department for Work and Pensions
+applies_to: DWP suppliers and contractors, where their contract's security schedule says so.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/dwp-procurement-security-policies-and-standards

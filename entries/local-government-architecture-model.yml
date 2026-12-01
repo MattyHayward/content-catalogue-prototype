@@ -1,0 +1,21 @@
+id: local-government-architecture-model
+title: Local Government Architecture Model
+short_description: A shared framework for understanding, describing and aligning how local government technology supports council services and operations
+long_description: >-
+  It guides GDS in building common products for local government, departments
+  building products and services for councils, councils working together on
+  shared products, and vendors making common capabilities, patterns and
+  dependencies more visible. It is a work in progress and will evolve.
+type: resource
+groups: [tools]
+scope: public-sector
+tags: [data, hosting, security, strategy]
+professions: [architecture]
+owner:
+  organisation: Government Digital Service
+applies_to: Councils, the government teams that build products for them, and their suppliers.
+source:
+  type: external
+  name: Government Digital Service
+  path: https://architecture.cddo.cabinetoffice.gov.uk/gds-local/
+related: [enterprise-architecture-resources]

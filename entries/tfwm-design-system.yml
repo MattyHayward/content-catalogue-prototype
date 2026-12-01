@@ -5,9 +5,10 @@ long_description: >-
   It sets out the components, patterns and styles TfWM teams and suppliers
   use, so services stay consistent and accessible.
 type: resource
+groups: [tools]
 scope: organisation
-tags: [service-design, accessibility, design]
-professions: [user-centred-design, engineering]
+tags: [accessibility, design, service-design]
+professions: [engineering]
 owner:
   organisation: Transport for West Midlands
 applies_to: Teams and suppliers building Transport for West Midlands digital services.

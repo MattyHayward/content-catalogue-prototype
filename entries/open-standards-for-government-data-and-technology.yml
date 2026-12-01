@@ -1,0 +1,22 @@
+id: open-standards-for-government-data-and-technology
+title: Open standards for government data and technology
+short_description: Using open standards to improve how government shares data and provides services.
+long_description: >-
+  It explains how government selects open standards, through the open
+  standards principles and the Open Standards Board, and lists the standards
+  chosen: for exchanging information such as calendar events and locations,
+  formatting dates, identifiers and language codes, and publishing documents,
+  contracts and grant data.
+type: resource
+groups: [rules]
+scope: public-sector
+tags: [data, open-standards]
+professions: [architecture, engineering]
+owner:
+  organisation: Government Digital Service
+applies_to: Government organisations choosing standards for software interoperability, data and document formats.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/collections/open-standards-for-government-data-and-technology
+related: [open-standards-principles]

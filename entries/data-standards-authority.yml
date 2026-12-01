@@ -1,0 +1,22 @@
+id: data-standards-authority
+title: Data Standards Authority
+short_description: The home of the Data Standards Authority, which improves how the public sector manages data so that it can be shared and used across government
+long_description: >-
+  Set up in April 2020 to improve cross-government coordination on data
+  standards, the DSA works with experts across the public sector, devolved
+  administrations, industry and academia on interoperability problems that
+  common standards can solve. The collection covers its strategy, operating
+  model and current projects.
+type: resource
+groups: [rules, tools]
+scope: public-sector
+tags: [api, data, open-standards]
+professions: [architecture, engineering]
+owner:
+  organisation: Government Digital Service
+applies_to: Public sector organisations that share data, and the people who choose their data standards.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/collections/data-standards-authority
+related: [data-standards-catalogue]

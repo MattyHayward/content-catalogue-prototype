@@ -1,0 +1,20 @@
+id: understanding-disabilities-and-impairments-user-profiles
+title: "Understanding disabilities and impairments: user profiles"
+short_description: A set of profiles highlighting common barriers users face when accessing digital services and tips for designing services everyone can use.
+long_description: >-
+  Seven profiles, such as a partially sighted screen reader user, a profoundly
+  deaf user and a dyslexic user, describe the barriers each person meets and
+  best practice for designing services they can use.
+type: guidance
+groups: [methods]
+scope: public-sector
+tags: [accessibility, design, service-design]
+professions: [engineering]
+owner:
+  organisation: Government Digital Service
+applies_to: Anyone designing, building or testing public services.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles
+related: [guide-to-wcag]

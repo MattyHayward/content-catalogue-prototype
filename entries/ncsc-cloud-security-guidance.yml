@@ -1,0 +1,20 @@
+id: ncsc-cloud-security-guidance
+title: Cloud security guidance
+short_description: How to choose, configure and use cloud services securely.
+long_description: >-
+  It helps organisations store and process data in the cloud, and build and
+  host their own services on cloud platforms, securely. It includes the cloud
+  security principles to look for when choosing a service.
+type: guidance
+groups: [rules, methods]
+scope: public-sector
+tags: [cloud, hosting, security]
+professions: [architecture, engineering, it-operations]
+owner:
+  organisation: National Cyber Security Centre
+applies_to: Organisations choosing, configuring or building on cloud services, including the public sector.
+source:
+  type: external
+  name: National Cyber Security Centre
+  path: https://www.ncsc.gov.uk/collection/cloud
+related: [cloud-first-policy]

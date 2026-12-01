@@ -1,0 +1,20 @@
+id: digital-economy-act-part-5-disclosing-information
+title: Disclosing information under Part 5 of the Digital Economy Act 2017
+short_description: How public authorities may disclose and use information under the public service delivery, debt and fraud powers in Part 5 of the Digital Economy Act 2017
+long_description: >-
+  The statutory code sets out the purpose and status of the powers in Chapters
+  1, 3 and 4 of Part 5, and the requirements everyone disclosing or using
+  information under them needs to understand, to share data lawfully to
+  improve public services and tackle debt and fraud.
+type: policy
+groups: [rules, methods]
+scope: public-sector
+tags: [data, data-protection]
+professions: [architecture]
+owner:
+  organisation: Cabinet Office
+applies_to: Public authorities that disclose or use information under the Part 5 powers.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/digital-economy-act-2017-part-5-codes-of-practice/code-of-practice-for-public-authorities-disclosing-information-under-chapters-1-3-and-4-public-service-delivery-debt-and-fraud-of-part-5-of-the-di

@@ -1,0 +1,19 @@
+id: secure-development-and-deployment
+title: Secure development and deployment guidance
+short_description: 8 Principles to help you improve and evaluate your development practices, and those of your suppliers
+long_description: >-
+  As systems are increasingly defined in code and tested and deployed
+  automatically, the principles help teams build security into how they
+  develop and deploy software, from the start rather than at the end.
+type: guidance
+groups: [rules, methods]
+scope: public-sector
+tags: [devops, security, software-development]
+professions: [engineering, it-operations]
+owner:
+  organisation: National Cyber Security Centre
+applies_to: Development teams, and organisations assessing their suppliers' development practices.
+source:
+  type: external
+  name: National Cyber Security Centre
+  path: https://www.ncsc.gov.uk/collection/developers-collection

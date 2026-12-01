@@ -6,9 +6,10 @@ long_description: >-
   following RESTful approaches and open standards, securing and versioning
   APIs, documenting them, and making them discoverable.
 type: standard
+groups: [rules]
 scope: public-sector
-tags: [api, open-standards, data, security]
-professions: [engineering, architecture, data]
+tags: [api, data, open-standards, security]
+professions: [architecture, engineering]
 owner:
   organisation: Government Digital Service
 applies_to: Government teams designing, building and running APIs.

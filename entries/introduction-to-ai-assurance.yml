@@ -1,0 +1,20 @@
+id: introduction-to-ai-assurance
+title: Introduction to AI assurance
+short_description: An introductory guide for practitioners interested in finding out how assurance techniques can support the development of responsible AI.
+long_description: >-
+  It explains what AI assurance is, the techniques and standards available for
+  measuring, evaluating and communicating whether AI systems can be trusted,
+  and how organisations can build assurance into the way they develop and use
+  AI.
+type: guidance
+groups: [methods]
+scope: public-sector
+tags: [ai, governance-and-assurance]
+professions: [architecture, engineering]
+owner:
+  organisation: Department for Science, Innovation and Technology
+applies_to: Practitioners developing, buying or using AI, and the people assuring it.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/introduction-to-ai-assurance/introduction-to-ai-assurance

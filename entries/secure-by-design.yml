@@ -7,10 +7,11 @@ long_description: >-
   clear ownership of risk and principles teams apply at each stage. Central
   government departments are expected to follow it.
 type: standard
+groups: [rules, methods]
 primary: true
 scope: public-sector
 tags: [security]
-professions: [cyber-security, architecture, engineering, it-operations, product-and-delivery]
+professions: [architecture, engineering, it-operations]
 owner:
   organisation: Government Cyber Unit
 applies_to: Government departments and arm's-length bodies, and the delivery and security teams working in them.

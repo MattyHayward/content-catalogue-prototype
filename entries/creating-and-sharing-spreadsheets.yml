@@ -1,0 +1,20 @@
+id: creating-and-sharing-spreadsheets
+title: Creating and sharing spreadsheets
+short_description: Spreadsheets are a common way to share data. Use this information to help you avoid common errors, improve interoperability and create more accessible spreadsheets.
+long_description: >-
+  It covers meeting users' needs, structuring and formatting data, choosing
+  open formats and making spreadsheets accessible, so files are easy to find
+  and use and carry less risk for your organisation. Statistics should follow
+  the Analysis Function's own guidance instead.
+type: guidance
+groups: [methods]
+scope: public-sector
+tags: [accessibility, data, open-standards]
+professions: [it-operations]
+owner:
+  organisation: Government Digital Service
+applies_to: Anyone in the public sector who creates, shares or publishes spreadsheets.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/guidance/creating-and-sharing-spreadsheets

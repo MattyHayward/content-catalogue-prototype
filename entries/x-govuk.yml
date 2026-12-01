@@ -1,0 +1,20 @@
+id: x-govuk
+title: X-GOVUK
+short_description: A community-maintained collection of resources which are useful for working on GOV.UK services.
+long_description: >-
+  It gathers design systems, patterns and components from across central and
+  local government, alongside community projects that extend the GOV.UK Design
+  System and tools.
+type: resource
+groups: [tools]
+scope: public-sector
+tags: [design, open-source, software-development]
+professions: [engineering]
+owner:
+  organisation: X-GOVUK
+applies_to: Teams designing and building GOV.UK services.
+source:
+  type: external
+  name: X-GOVUK
+  path: https://x-govuk.org/
+related: [gov-uk-design-system]

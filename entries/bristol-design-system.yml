@@ -6,9 +6,10 @@ long_description: >-
   System, adapted for Bristol City Council's brand and the people who use its
   services.
 type: resource
+groups: [tools]
 scope: organisation
-tags: [service-design, accessibility, design]
-professions: [user-centred-design, engineering]
+tags: [accessibility, design, service-design]
+professions: [engineering]
 owner:
   organisation: Bristol City Council
 applies_to: Teams and suppliers building Bristol City Council's digital services.

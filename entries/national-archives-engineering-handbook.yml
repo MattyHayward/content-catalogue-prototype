@@ -1,0 +1,20 @@
+id: national-archives-engineering-handbook
+title: The National Archives Engineering Handbook
+short_description: A one-stop guide for all engineering questions at The National Archives
+long_description: >-
+  It covers accessibility, APIs, browser support, licences, security, testing,
+  URLs and ways of working, to help engineers deliver high quality, inclusive
+  and maintainable services that meet the standards and regulations for public
+  sector websites. It is regularly reviewed and refined.
+type: standard
+groups: [rules]
+scope: organisation
+tags: [devops, open-source, software-development]
+professions: [engineering]
+owner:
+  organisation: The National Archives
+applies_to: Software and frontend developers, technical architects and designers at The National Archives.
+source:
+  type: external
+  name: The National Archives
+  path: https://nationalarchives.github.io/engineering-handbook/

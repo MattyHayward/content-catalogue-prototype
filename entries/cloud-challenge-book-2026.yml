@@ -8,10 +8,11 @@ long_description: >-
   delivering commercial value at national scale. It is aimed at current and
   prospective industry partners.
 type: guidance
+groups: [methods]
 primary: true
 scope: public-sector
-tags: [cloud, strategy, procurement, ai, security, legacy]
-professions: [architecture, it-operations, engineering]
+tags: [ai, cloud, legacy, procurement, security, strategy]
+professions: [architecture, engineering, it-operations]
 owner:
   organisation: Government Digital Service
 applies_to: Industry partners working, or wanting to work, with government on cloud and digital infrastructure.

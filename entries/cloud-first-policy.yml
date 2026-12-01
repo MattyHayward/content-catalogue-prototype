@@ -7,6 +7,7 @@ long_description: >-
   when other approaches may be justified, and how the policy relates to buying
   and hosting technology.
 type: policy
+groups: [rules]
 primary: true
 scope: public-sector
 tags: [cloud, hosting, procurement]

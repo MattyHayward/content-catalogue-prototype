@@ -1,0 +1,19 @@
+id: digital-and-data-essentials-for-senior-civil-servants
+title: Digital and Data essentials for senior civil servants
+short_description: Essential skills for senior civil servants to keep pace with Digital and Data developments and help government provide better services for users.
+long_description: >-
+  The essentials describe what senior civil servants should understand and be
+  able to do across digital, data and technology, such as valuing good quality
+  data and supporting ethical data practice, to meet the ambitions of the
+  Declaration on Government Reform.
+type: resource
+groups: [methods]
+scope: government
+tags: [careers, strategy]
+owner:
+  organisation: Government Digital Service
+applies_to: Senior civil servants, and the people who plan their learning.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/digital-data-and-technology-essentials-for-senior-civil-servants/digital-data-and-technology-essentials-for-senior-civil-servants

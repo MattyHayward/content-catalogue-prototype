@@ -7,10 +7,11 @@ long_description: >-
   free, each service gets a free allowance of text messages, and letters are
   charged at cost.
 type: product
+groups: [tools]
 primary: true
 scope: government
 tags: [api, service-design]
-professions: [engineering, product-and-delivery, user-centred-design]
+professions: [engineering]
 owner:
   organisation: Government Digital Service
 applies_to: Teams in central government, local government and the NHS that send messages to their users.

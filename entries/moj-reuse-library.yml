@@ -7,13 +7,14 @@ long_description: >-
   histories. It helps teams find existing work and connect with others working
   on similar problems.
 type: resource
+groups: [tools]
 scope: government
-tags: [service-design, open-source, communities, design]
-professions: [user-centred-design, engineering, product-and-delivery]
+tags: [communities, design, open-source, service-design]
+professions: [engineering]
 owner:
   organisation: Ministry of Justice
 applies_to: Teams across government looking for work to reuse, and teams with work to share.
 source:
   type: external
   name: Ministry of Justice
-  path: https://reuselibrary.service.justice.gov.uk/new-starter-guide
+  path: https://reuselibrary.service.justice.gov.uk/

@@ -14,8 +14,8 @@ entry is set up in the site itself.
 
 1. Copy an existing file in `entries/` and name it after the new entry's
    `id`, for example `entries/my-standard.yml`.
-2. Fill in the fields (see below). Take `type`, `tags` and `professions`
-   from `vocabularies.yml`. To add a value, add it there in the same pull
+2. Fill in the fields (see below). Take `type`, `groups`, `scope`, `tags`
+   and `professions` from `vocabularies.yml`. To add a value, add it there in the same pull
    request.
 3. Open a pull request. The checks validate every file, and the entry's
    owners, as listed in `.github/CODEOWNERS`, review it.
@@ -32,15 +32,17 @@ python scripts/validate.py
 
 | Field | Required | What it is |
 | --- | --- | --- |
-| `id` | yes | Lower case and hyphens. Must match the file name. It becomes the entry's address on the site (`/<group>/<id>/`), so don't change it once published. |
+| `id` | yes | Lower case and hyphens. Must match the file name. It becomes the entry's address on the site (`/<id>/`), so don't change it once published. |
 | `title` | yes | The entry's name, as its owner publishes it. |
 | `short_description` | yes | One sentence, up to 180 characters, for the card that links to the entry. |
 | `long_description` | yes | The opening paragraph of the entry's front page, up to 1,200 characters. |
-| `type` | yes | One value from `types` in `vocabularies.yml`. It decides the group the entry is listed in and its page layout. |
+| `type` | yes | One value from `types` in `vocabularies.yml`. It decides the entry's page layout, and the section it is listed under within a group. |
+| `groups` | no | Any of `groups`: the sections of the site the entry is listed in, for example `[rules, methods]`. Leave it out to list the entry in none. |
+| `layout` | no | `generic` to lay the entry out freely, as any other page of the site is, instead of in its type's layout: one page, whose `index` is its whole content. Any type may use it. Not for `external` entries, which have no page. |
 | `primary` | no | `true` to rank the entry above others where they compete, for example in search and filtered lists. Defaults to `false`. |
 | `scope` | yes | One value from `scope`: how widely the entry is meant to be used, from the whole public sector to a single organisation. |
 | `tags` | yes | One or more topics from `tags`, used for filtering. |
-| `professions` | yes | One or more from `professions`: who the entry is for. |
+| `professions` | no | Any of `professions`: who the entry is for. Leave it out if it isn't for any of them in particular. |
 | `owner` | yes | `organisation`, and optionally `team` and a `contact` (`email`, `url` or `slack`). |
 | `source` | yes | Where the content is (see below). |
 | `status` | no | `current` (default), `draft` (not shown on the site) or `withdrawn` (shown with a withdrawn notice). |
@@ -58,7 +60,7 @@ Every source has a `type`, a `name` (where it is published, for example
 | `type` | `path` | Other fields | The site |
 | --- | --- | --- | --- |
 | `external` | The `https://` address where it is published | | Lists the entry, and its card links straight to the address. There is no page for it on the site, unless it is a tool with `links`. |
-| `repo` | The GitHub repository, as `owner/name` | `branch` (default `main`), `directory` (optional), `ref` (optional tag or commit to pin) | Syncs the repository and serves its pages under `/<group>/<id>/`. The repository can use the `guidance.yml` format or be a tech-docs site. A tech-docs site is read from the repository root, so leave out `directory`. |
+| `repo` | The GitHub repository, as `owner/name` | `branch` (default `main`), `directory` (optional), `ref` (optional tag or commit to pin) | Syncs the repository and serves its pages under `/<id>/`. The repository can use the `guidance.yml` format or be a tech-docs site. A tech-docs site is read from the repository root, so leave out `directory`. |
 | `hosted` | A directory under `content/` with a `guidance.yml` | | As `repo`, but the content is held here. |
 
 Pinning a `repo` source with `ref` means changes in that repository only
@@ -69,14 +71,19 @@ after review here.
 ## Groups
 
 The site lists entries in the groups defined under `groups` in
-`vocabularies.yml`, in that order, each at its own address (for example
-`/standards-and-policies/`). Each type names its group. A type with no group,
-such as `blog`, is not listed. On a group's page, entries with
-`primary: true` come first, then the rest in a section for each type, headed
-with the type's `plural`.
+`vocabularies.yml`, in that order, each at its own address (`/rules/`,
+`/tools/` and `/methods/`). Each entry's `groups` says which it is listed
+in: one, several or none. On a group's page, entries with `primary: true`
+come first, then the rest in a section for each type, headed with the type's
+`plural`.
 
-Moving a type to another group moves its entries' addresses. The site
-redirects the old addresses.
+As a guide, standards, principles, policy and strategy are rules, resources
+and products are tools, and guidance and methods are methods. Add a second
+group where an entry clearly fits both, for example a standard that is also
+an assessment method. A blog is usually in no group.
+
+An entry's address is `/<id>/` whatever its groups, so adding it to a group
+or taking it out never moves it.
 
 
 ## Types and layouts
@@ -96,6 +103,9 @@ Each type in `vocabularies.yml` names one of these layouts:
 An `external` entry has no page, so its layout is not used, except for a tool
 with `links`.
 
+Any entry with a page may set `layout: generic` instead: one free-form page,
+laid out as any other page of the site is, whatever its type.
+
 
 ## Hosted content
 
@@ -108,7 +118,7 @@ Markdown pages. Each page starts with front matter giving at least its
 | `requirements` | `index` for the front page, and `requirements`: the pages in order. They are numbered in that order, and each page's front matter has a `summary` for the front page's list. | `content/example-technology-code-of-practice` |
 | `policy` | `index` only. The page has one `##` section for each part of the policy, in order, shown as expandable sections. | `content/example-byod-mobiles-policy` |
 | `guide` | `index`, and `navigation`: groups of pages, each with a `title`, nested with `pages`. | `content/example-markdown-guide`, which also shows every kind of Markdown the site renders |
-| `steps` | `index`, and `steps`: the pages in order, numbered in that order. Any `navigation` groups are reference pages outside the numbered steps. | `content/incident-reviews` |
+| `steps` | `index`, and `steps`: the pages in order, numbered in that order. Any `navigation` groups are reference pages outside the numbered steps. | `content/example-incident-reviews` |
 | `generic` | `index` only: the page's whole content. Any other page in the directory is not used. | none yet |
 
 

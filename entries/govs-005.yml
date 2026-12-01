@@ -5,10 +5,11 @@ long_description: >-
   It helps organisations improve public services, work more efficiently and
   manage risk.
 type: standard
+groups: [rules, methods]
 primary: true
 scope: public-sector
-tags: [strategy, data, security, spend-controls]
-professions: [architecture, it-operations, data, product-and-delivery]
+tags: [data, security, spend-controls, strategy]
+professions: [architecture, it-operations]
 owner:
   organisation: Government Digital Service
 applies_to: Government departments and their arm's-length bodies.

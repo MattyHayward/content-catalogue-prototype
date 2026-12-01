@@ -1,0 +1,20 @@
+id: assurance-for-agile-delivery-of-digital-services
+title: Assurance for agile delivery of digital services
+short_description: Guidance for reviewers on the assurance and approvals for digital projects where agile ways of working are in use.
+long_description: >-
+  Assurance reviews of a project or programme that works in an agile way must
+  include at least one reviewer with agile delivery experience. The guidance
+  covers what reviewers need to consider in the discovery and beta phases.
+type: guidance
+groups: [methods]
+scope: government
+tags: [governance-and-assurance]
+professions: [architecture]
+owner:
+  organisation: National Infrastructure and Service Transformation Authority
+applies_to: Assurance reviewers, and the teams delivering government digital projects and programmes.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/assurance-for-agile-delivery-of-digital-services
+related: [digital-assurance-playbook]

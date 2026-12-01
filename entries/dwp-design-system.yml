@@ -5,9 +5,10 @@ long_description: >-
   It extends the GOV.UK Design System with components and patterns designed
   for DWP's users, including the staff who use its internal services.
 type: resource
+groups: [tools]
 scope: organisation
-tags: [service-design, accessibility, design]
-professions: [user-centred-design, engineering]
+tags: [accessibility, design, service-design]
+professions: [engineering]
 owner:
   organisation: Department for Work and Pensions
 applies_to: Teams and suppliers building DWP digital services.

@@ -1,0 +1,21 @@
+id: architectural-decision-record-framework
+title: Architectural Decision Record Framework
+short_description: This framework is designed to establish the practice of documenting architectural decisions made during the design and development of systems.
+long_description: >-
+  It explains what counts as an architectural decision, how to record one
+  consistently, and when a team can make a decision itself and when it should
+  escalate one with wider strategic or technical impact. Recording decisions
+  this way makes them visible and traceable across teams, programmes and
+  departments.
+type: method
+groups: [tools, methods]
+scope: public-sector
+tags: [governance-and-assurance, software-development]
+professions: [architecture, engineering, it-operations]
+owner:
+  organisation: Government Digital Service
+applies_to: Teams, programmes and departments making architectural decisions about their systems.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/architectural-decision-record-framework/architectural-decision-record-framework

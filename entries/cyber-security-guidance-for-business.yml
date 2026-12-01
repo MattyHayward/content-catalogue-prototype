@@ -1,0 +1,20 @@
+id: cyber-security-guidance-for-business
+title: Cyber security guidance for business
+short_description: Guidance to help businesses and organisations improve online security and protect against cyber threats.
+long_description: >-
+  It sets out simple first steps, points to the NCSC's fuller guidance and
+  tools such as the Cyber Action Toolkit, and brings together the government's
+  cyber security codes of practice and its open letters to business leaders.
+type: guidance
+groups: [methods]
+scope: public-sector
+tags: [security]
+professions: [it-operations]
+owner:
+  organisation: Government Cyber Unit
+applies_to: Businesses and organisations of all sizes. It is written for business rather than the public sector.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/collections/cyber-security-guidance-for-business
+related: [cyber-security-codes-of-practice]

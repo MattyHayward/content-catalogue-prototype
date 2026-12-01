@@ -10,9 +10,10 @@ long_description: >-
   the Legacy IT Asset Register each year, giving a government-wide view of
   legacy risk.
 type: method
+groups: [tools, methods]
 scope: public-sector
 tags: [legacy, security, strategy]
-professions: [architecture, it-operations, cyber-security]
+professions: [architecture, engineering, it-operations]
 owner:
   organisation: Government Digital Service
 applies_to: Government departments and other public sector organisations.

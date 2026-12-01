@@ -7,9 +7,10 @@ long_description: >-
   that suit their context. It is useful to risk owners and decision makers as
   well as security practitioners.
 type: guidance
+groups: [methods]
 scope: public-sector
 tags: [security]
-professions: [cyber-security, architecture, it-operations]
+professions: [architecture, it-operations]
 owner:
   organisation: National Cyber Security Centre
 applies_to: Risk owners, security practitioners and technical teams in any organisation.

@@ -1,0 +1,20 @@
+id: gds-digital-transformation-github
+title: GDS Digital Transformation on GitHub
+short_description: Code and shared tooling from the Digital Transformation group in GDS, which helps teams across government build and run better services
+long_description: >-
+  The group focuses on practical engineering support for delivery teams, reuse
+  across services and departments, and shared patterns, guidance and tooling
+  for secure, sustainable technical delivery. Its repositories are where that
+  shared work is published.
+type: resource
+groups: [tools]
+scope: organisation
+tags: [open-source, software-development]
+professions: [engineering]
+owner:
+  organisation: Government Digital Service
+applies_to: Engineers in government looking for reusable patterns and tooling.
+source:
+  type: external
+  name: GitHub
+  path: https://github.com/gds-dtx

@@ -1,9 +1,9 @@
 """Check the catalogue before a change merges.
 
 The JSON Schemas check each file's shape. This also checks what a schema
-cannot: that each entry's id matches its file name, that its type, scope,
-tags and professions come from vocabularies.yml, that each type's group
-exists, that only tool-layout entries carry a version and links, that every id
+cannot: that each entry's id matches its file name, that its type, groups,
+scope, tags and professions come from vocabularies.yml, that only
+tool-layout entries carry a version and links, that every id
 the catalogue refers to exists, and that each hosted source's directory has a
 guidance.yml.
 
@@ -18,7 +18,6 @@ import yaml
 from jsonschema import Draft202012Validator
 
 ROOT = Path(__file__).resolve().parent.parent
-# Groups first: each type's group is checked against them.
 VOCABULARY_NAMES = ("groups", "types", "scope", "professions", "tags")
 LAYOUTS = ("requirements", "policy", "guide", "steps", "tool", "generic", "media")
 
@@ -66,9 +65,6 @@ def check_vocabularies(vocabularies, errors: list[str]) -> tuple[dict[str, set[s
                         f"vocabularies: types.{key} needs a layout of {', '.join(LAYOUTS)}"
                     )
                 layouts[key] = value.get("layout")
-                # No group is allowed: the type's entries are then not listed.
-                if "group" in value and value["group"] not in known["groups"]:
-                    errors.append(f"vocabularies: types.{key} group '{value['group']}' is not in groups")
         known[name] = set(values)
     return known, layouts
 
@@ -117,8 +113,11 @@ def main() -> int:
                     errors.append(f"{name}: {field} is only for tool-layout types (resource, product)")
         if entry["scope"] not in known["scope"]:
             errors.append(f"{name}: scope '{entry['scope']}' is not in vocabularies.yml")
-        for field in ("tags", "professions"):
-            for value in entry[field]:
+        # Groups and professions may be left out: an entry in no group is not
+        # listed in any section, and one with no professions is not shown
+        # under any profession's filter.
+        for field in ("groups", "tags", "professions"):
+            for value in entry.get(field, []):
                 if value not in known[field]:
                     errors.append(f"{name}: {field} value '{value}' is not in vocabularies.yml")
         for related in entry.get("related", []):

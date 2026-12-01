@@ -6,9 +6,10 @@ long_description: >-
   surveys and statistical outputs, along with guidance on accessibility and
   content.
 type: resource
+groups: [tools]
 scope: organisation
-tags: [service-design, accessibility, data, design]
-professions: [user-centred-design, engineering, data]
+tags: [accessibility, data, design, service-design]
+professions: [engineering]
 owner:
   organisation: Office for National Statistics
 applies_to: Teams designing and building ONS services and statistical products.

@@ -1,0 +1,21 @@
+id: device-security-principles-for-manufacturers
+title: Device security principles for manufacturers
+short_description: Principles to guide manufacturers in the design of secure, enterprise-connected devices.
+long_description: >-
+  Produced with DSIT, the principles help organisations gain confidence that
+  enterprise-connected devices are protected against common cyber security
+  threats. Manufacturers can publish a response showing how their devices meet
+  them.
+type: principles
+groups: [rules]
+scope: public-sector
+tags: [end-user-devices, security]
+professions: [it-operations]
+owner:
+  organisation: National Cyber Security Centre
+applies_to: Manufacturers of enterprise-connected devices, and the organisations that buy them.
+source:
+  type: external
+  name: National Cyber Security Centre
+  path: https://www.ncsc.gov.uk/collection/device-security-principles-for-manufacturers
+related: [ncsc-device-security-guidance]

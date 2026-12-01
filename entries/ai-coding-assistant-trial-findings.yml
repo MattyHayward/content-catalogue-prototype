@@ -1,0 +1,21 @@
+id: ai-coding-assistant-trial-findings
+title: "AI coding assistant trial: UK public sector findings report"
+short_description: UK public sector findings from a cross-government trial of AI coding assistants to understand how these tools could help software engineering.
+long_description: >-
+  GDS made 2,500 licences for AI coding assistants available across central
+  government from November 2024 to February 2025, and collected survey,
+  telemetry and exit data from the people using them. The report sets out what
+  the trial found and what it means for engineering teams considering these
+  tools.
+type: resource
+groups: [methods]
+scope: government
+tags: [ai, software-development]
+professions: [engineering]
+owner:
+  organisation: Government Digital Service
+applies_to: Engineering and development teams in government considering AI coding assistants.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/ai-coding-assistant-trial/ai-coding-assistant-trial-uk-public-sector-findings-report

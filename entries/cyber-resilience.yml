@@ -1,0 +1,20 @@
+id: cyber-resilience
+title: Cyber resilience
+short_description: Details of the government's cyber resilience policy for businesses and organisations.
+long_description: >-
+  Cyber resilience is the ability to prepare for, respond to and recover from
+  cyber attacks and security breaches. The collection brings together cyber
+  resilience policy, such as the Cyber Governance Code of Practice, with
+  research and statistics including the Cyber Security Breaches Survey.
+type: resource
+groups: [rules, methods]
+scope: public-sector
+tags: [security]
+professions: [architecture, it-operations]
+owner:
+  organisation: Government Cyber Unit
+applies_to: Organisations across the UK, including the public sector, and the people who set their cyber security policy.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/collections/cyber-resilience

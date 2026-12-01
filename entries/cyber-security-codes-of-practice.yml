@@ -1,0 +1,21 @@
+id: cyber-security-codes-of-practice
+title: Cyber security codes of practice
+short_description: This page brings together the government's codes of practice for cyber security. It explains who they are aimed at and how they align with Cyber Essentials.
+long_description: >-
+  The voluntary codes set a baseline of good practice for particular risks:
+  cyber governance, software security, AI cyber security, app stores and app
+  developers, and consumer connected devices. A modular approach shows how
+  they fit together.
+type: standard
+groups: [rules, tools, methods]
+scope: public-sector
+tags: [security]
+professions: [architecture, engineering, it-operations]
+owner:
+  organisation: Government Cyber Unit
+applies_to: Organisations that build, sell or run software, apps, AI and connected devices, and the leaders responsible for their cyber security.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/collections/cyber-security-codes-of-practice
+related: [ai-cyber-security-code-of-practice, software-security-code-of-practice-implementation-guidance]

@@ -7,10 +7,10 @@ long_description: >-
   alternative to PDF and document forms, which are hard for users to complete
   and for teams to process.
 type: product
+groups: [tools]
 primary: true
 scope: government
-tags: [service-design, accessibility]
-professions: [user-centred-design, product-and-delivery]
+tags: [accessibility, service-design]
 owner:
   organisation: Government Digital Service
 applies_to: Central government organisations that need to publish forms on GOV.UK.

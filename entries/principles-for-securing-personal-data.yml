@@ -1,0 +1,22 @@
+id: principles-for-securing-personal-data
+title: Principles for securing personal data in government services
+short_description: Data security control principles to use when processing and sharing personal data in your service.
+long_description: >-
+  The principles help anyone developing a system or service that processes or
+  shares personal data to apply the right security controls. They are mainly
+  for people in government organisations and arm's-length bodies, from chief
+  digital and information officers and CISOs to data protection officers, data
+  owners and analysts.
+type: principles
+groups: [rules]
+scope: government
+tags: [data, data-protection, security]
+professions: [architecture, engineering, it-operations]
+owner:
+  organisation: Government Digital Service
+applies_to: People in government organisations and arm's-length bodies who build, run or own services that process personal data.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/guidance/principles-for-securing-personal-data-in-government-services
+related: [gdpr-guidance-and-resources]

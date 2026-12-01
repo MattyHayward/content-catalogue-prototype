@@ -1,0 +1,21 @@
+id: digital-and-legacy-application-services
+title: Digital & Legacy Application Services (RM6335)
+short_description: A commercial agreement for IT digital and legacy application services, to help organisations move to applications less dependent on legacy technology
+long_description: >-
+  Through the Government Commercial Agency, formerly Crown Commercial Service,
+  organisations can buy services to develop and implement new applications,
+  and to move to an application support model that is not dependent on legacy
+  technologies.
+type: product
+groups: [tools]
+scope: public-sector
+tags: [legacy, procurement]
+professions: [architecture, engineering, it-operations]
+owner:
+  organisation: Government Commercial Agency
+applies_to: Central government departments and UK public sector bodies, including local authorities, health, police, fire and rescue, education and devolved administrations.
+source:
+  type: external
+  name: Government Commercial Agency
+  path: https://www.gca.gov.uk/agreements/RM6335
+related: [managing-legacy-technology]

@@ -1,0 +1,22 @@
+id: non-corporate-communication-channels
+title: Using non-corporate communication channels (e.g. WhatsApp, private email, SMS) for government business
+short_description: When and how non-corporate channels such as WhatsApp, private email and SMS may be used for government business
+long_description: >-
+  It replaces earlier guidance on private email, setting government policy and
+  good practice so that discussions can be efficient while reducing risks to
+  the security of information and keeping to good record-keeping,
+  accountability and transparency. Departments must link to it in their own
+  guidance to staff.
+type: guidance
+groups: [methods]
+scope: government
+tags: [data, end-user-devices, security]
+professions: [it-operations]
+owner:
+  organisation: Cabinet Office
+applies_to: Central government departments and their arm's-length bodies.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/non-corporate-communication-channels-for-government-business/using-non-corporate-communication-channels-eg-whatsapp-private-email-sms-for-government-business-html
+related: [example-byod-mobiles-policy]

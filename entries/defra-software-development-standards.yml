@@ -1,0 +1,21 @@
+id: defra-software-development-standards
+title: Defra Software Development Standards
+short_description: Standards and guidance for software development across the Defra group
+long_description: >-
+  They cover principles, packaging and deployment, databases, documentation
+  and non-strategic technologies, with guides to processes and how to
+  contribute. They form part of Defra's software development standards policy,
+  and apply to all software development for the Defra group, whether by staff,
+  contingent workers or suppliers.
+type: standard
+groups: [rules]
+scope: organisation
+tags: [devops, open-source, security, software-development]
+professions: [engineering]
+owner:
+  organisation: Department for Environment, Food & Rural Affairs
+applies_to: Everyone developing software for the Defra group, including contractors and suppliers.
+source:
+  type: external
+  name: Defra
+  path: https://defra.github.io/software-development-standards/

@@ -7,8 +7,9 @@ long_description: >-
   no longer cost-effective or above acceptable risk. Organisations use it with
   the legacy IT risk assessment framework to identify and prioritise systems.
 type: guidance
+groups: [methods]
 scope: public-sector
-tags: [strategy, legacy]
+tags: [legacy, strategy]
 professions: [architecture, it-operations]
 owner:
   organisation: Government Digital Service

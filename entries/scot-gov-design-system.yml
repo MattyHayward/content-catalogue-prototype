@@ -6,9 +6,10 @@ long_description: >-
   accessibility guidance, that Scottish public sector organisations use to
   make consistent websites and services.
 type: resource
+groups: [tools]
 scope: devolved
-tags: [service-design, accessibility, design]
-professions: [user-centred-design, engineering]
+tags: [accessibility, design, service-design]
+professions: [engineering]
 owner:
   organisation: Scottish Government
 applies_to: The Scottish Government and other Scottish public sector bodies.

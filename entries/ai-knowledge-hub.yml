@@ -7,13 +7,14 @@ long_description: >-
   exploring or adopting AI. Use it to see what other teams have built before
   starting something similar.
 type: resource
+groups: [tools]
 scope: government
 tags: [ai]
-professions: [data, engineering, architecture, product-and-delivery]
+professions: [architecture, engineering]
 owner:
   organisation: Government Digital Service
 applies_to: Public sector teams exploring, building or buying AI.
 source:
   type: external
-  name: Incubation for AI
+  name: i.AI
   path: https://ai.gov.uk/knowledge-hub/

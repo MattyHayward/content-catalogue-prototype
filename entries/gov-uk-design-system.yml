@@ -5,10 +5,11 @@ long_description: >-
   Learn from the research and experience of other service teams and avoid
   repeating work that’s already been done.
 type: resource
+groups: [tools, methods]
 primary: true
 scope: government
-tags: [service-design, accessibility, open-source, design]
-professions: [user-centred-design, engineering]
+tags: [accessibility, design, open-source, service-design]
+professions: [engineering]
 owner:
   organisation: Government Digital Service
 applies_to: Teams designing and building services that are on GOV.UK, or should look like they are.

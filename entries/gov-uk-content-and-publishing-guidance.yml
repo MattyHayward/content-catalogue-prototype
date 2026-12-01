@@ -7,9 +7,9 @@ long_description: >-
   publishing applications. It is for publishers and content designers who
   create and maintain content on GOV.UK.
 type: guidance
+groups: [methods]
 scope: public-sector
-tags: [service-design, accessibility, design]
-professions: [user-centred-design]
+tags: [accessibility, design, service-design]
 owner:
   organisation: Government Digital Service
 applies_to: Publishers and content designers in organisations that publish on GOV.UK.

@@ -1,0 +1,20 @@
+id: using-graphql-for-your-api
+title: Using GraphQL for your API
+short_description: Understand the challenges and considerations around using GraphQL such as security, versioning, caching, tooling and team skills.
+long_description: >-
+  It explains what GraphQL is, its benefits over REST for querying complex
+  data structures, and what to weigh up before choosing it, given its
+  relatively low adoption.
+type: guidance
+groups: [methods]
+scope: public-sector
+tags: [api, software-development]
+professions: [engineering]
+owner:
+  organisation: Government Digital Service
+applies_to: Teams designing APIs in the public sector.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/guidance/using-graphql-for-your-api
+related: [api-technical-and-data-standards]

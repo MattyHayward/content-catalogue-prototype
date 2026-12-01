@@ -1,0 +1,20 @@
+id: identifying-and-recording-critical-data-assets
+title: Identifying and recording critical data assets
+short_description: Find out what critical data assets are in a cross-government context, why they matter, and how to report them.
+long_description: >-
+  It explains what critical data assets are and how to identify, record and
+  report them. It is mandatory for central government departments and their
+  arm's-length bodies, and optional for public corporations.
+type: guidance
+groups: [methods]
+scope: government
+tags: [data, governance-and-assurance]
+professions: [architecture]
+owner:
+  organisation: Government Digital Service
+applies_to: Central government departments and their arm's-length bodies, which must follow it.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/identify-and-record-critical-data-assets/identifying-and-recording-critical-data-assets
+related: [metadata-standards-for-sharing-and-publishing-data]

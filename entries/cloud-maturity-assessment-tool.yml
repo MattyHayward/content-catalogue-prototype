@@ -1,0 +1,21 @@
+id: cloud-maturity-assessment-tool
+title: Cloud Maturity Model and Assessment Tool
+short_description: A quick, self-guided assessment of your organisation's use of cloud, with targeted guidance for each answer
+long_description: >-
+  It covers governance, security, operations, cost management and more, with
+  guidance aligned to NCSC, NIST and GOV.UK good practice. Your answers are
+  kept only in your browser, and you can save a report and load it later to
+  build on your previous results.
+type: method
+groups: [tools]
+scope: public-sector
+tags: [cloud, hosting, strategy]
+professions: [architecture, it-operations]
+owner:
+  organisation: Government Digital Service
+applies_to: Public sector organisations assessing and improving how they use cloud.
+source:
+  type: external
+  name: Government Digital Service
+  path: https://co-cddo.github.io/cloudmaturity/assessment/
+related: [cloud-guide-for-the-public-sector]

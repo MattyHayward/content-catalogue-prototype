@@ -1,0 +1,21 @@
+id: accessibility-requirements-for-public-sector-bodies
+title: Understanding accessibility requirements for public sector bodies
+short_description: Help your team understand why they need to meet the website and mobile app accessibility regulations.
+long_description: >-
+  It explains what accessibility means, who it helps and what the
+  accessibility regulations require of public sector websites and mobile apps,
+  including meeting accessibility standards and publishing an accessibility
+  statement.
+type: guidance
+groups: [rules]
+scope: public-sector
+tags: [accessibility, design]
+professions: [engineering]
+owner:
+  organisation: Government Digital Service
+applies_to: Public sector bodies, and the teams that run their websites and mobile apps.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps
+related: [guide-to-wcag]

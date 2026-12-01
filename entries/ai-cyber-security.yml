@@ -1,0 +1,20 @@
+id: ai-cyber-security
+title: AI cyber security
+short_description: Policy documents and research papers supporting the government's work to address cyber security risks to AI
+long_description: >-
+  It includes the AI Cyber Security Code of Practice and the government's
+  response on AI cyber security, alongside research into AI security
+  standards, regulation and guidance, and the market for AI security services.
+type: resource
+groups: [rules, methods]
+scope: public-sector
+tags: [ai, security]
+professions: [architecture, engineering]
+owner:
+  organisation: Department for Science, Innovation and Technology
+applies_to: Anyone developing, deploying or securing AI systems, and those setting policy for them.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/collections/ai-cyber-security
+related: [ai-cyber-security-code-of-practice]

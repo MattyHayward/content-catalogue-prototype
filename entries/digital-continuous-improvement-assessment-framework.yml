@@ -1,0 +1,20 @@
+id: digital-continuous-improvement-assessment-framework
+title: Digital and Data continuous improvement assessment framework
+short_description: Helps government organisations self-assess how well they meet and apply the Digital Functional Standard, GovS 005
+long_description: >-
+  It draws on, but does not replace, the functional standard, and should be
+  read with it. It is designed to drive continuous improvement within and
+  across government.
+type: method
+groups: [tools]
+scope: government
+tags: [governance-and-assurance, strategy]
+professions: [architecture, it-operations]
+owner:
+  organisation: Government Digital Service
+applies_to: Government organisations that the Digital Functional Standard applies to.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/government-functional-standard-govs-005-digital/digital-and-data-continuous-improvement-assesment-framework-hmtl
+related: [govs-005]

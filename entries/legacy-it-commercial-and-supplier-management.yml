@@ -1,0 +1,20 @@
+id: legacy-it-commercial-and-supplier-management
+title: Commercial and supplier management approach to mitigating and preventing legacy IT
+short_description: How to use commercial and supplier management to prevent future legacy IT, and mitigate the legacy IT you already have
+long_description: >-
+  Supporting the Digital, Data and Technology Playbook, it explains how to
+  build clear and flexible requirements into contracts from the start, and
+  manage contracts throughout their life with preventing legacy IT in mind.
+type: guidance
+groups: [methods]
+scope: government
+tags: [legacy, procurement]
+professions: [architecture, engineering, it-operations]
+owner:
+  organisation: Government Digital Service
+applies_to: Commercial, digital and technology teams in central government buying technology and managing its contracts.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/how-to-mitigate-and-prevent-legacy-it/commercial-and-supplier-management-approach-to-mitigating-and-preventing-legacy-it
+related: [digital-data-and-technology-playbook, managing-legacy-technology]

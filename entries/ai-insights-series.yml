@@ -8,9 +8,10 @@ long_description: >-
   and bias in large language models. It complements the AI Playbook with
   practical implementation advice.
 type: guidance
+groups: [methods]
 scope: government
 tags: [ai, data, security, software-development]
-professions: [data, engineering, architecture]
+professions: [architecture, engineering]
 owner:
   organisation: Government Digital Service
 applies_to: Technical teams in government and the public sector implementing AI solutions.

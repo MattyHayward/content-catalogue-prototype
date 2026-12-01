@@ -6,8 +6,9 @@ long_description: >-
   the languages Companies House uses, alongside general development practices.
   They help keep code consistent and easier to maintain across teams.
 type: standard
+groups: [rules]
 scope: organisation
-tags: [software-development, open-source]
+tags: [open-source, software-development]
 professions: [engineering]
 owner:
   organisation: Companies House

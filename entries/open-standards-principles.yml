@@ -7,10 +7,11 @@ long_description: >-
   together and organisations avoid being locked in to one supplier. Government
   bodies are expected to follow them when choosing technology.
 type: principles
+groups: [rules]
 primary: true
 scope: public-sector
-tags: [open-standards, procurement, data]
-professions: [architecture, engineering, data]
+tags: [data, open-standards, procurement]
+professions: [architecture, engineering]
 owner:
   organisation: Cabinet Office
 applies_to: Government organisations specifying and choosing software, data and document formats.

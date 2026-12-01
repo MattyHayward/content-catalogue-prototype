@@ -1,0 +1,22 @@
+id: ai-cyber-security-code-of-practice
+title: Code of Practice for the Cyber Security of AI
+short_description: The code of practice and implementation guide sets out measures to address cyber security risks to artificial intelligence (AI) systems.
+long_description: >-
+  The voluntary code sets baseline security requirements for AI, addressing
+  risks that set it apart from other software, such as data poisoning, model
+  obfuscation and indirect prompt injection. It is the basis for a global
+  standard being developed with the European Telecommunications Standards
+  Institute (ETSI).
+type: standard
+groups: [rules, methods]
+scope: public-sector
+tags: [ai, security]
+professions: [architecture, engineering]
+owner:
+  organisation: Department for Science, Innovation and Technology
+applies_to: Organisations that develop, deploy or operate AI systems, including in the public sector.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/ai-cyber-security-code-of-practice/code-of-practice-for-the-cyber-security-of-ai
+related: [ai-cyber-security]

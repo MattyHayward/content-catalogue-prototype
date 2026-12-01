@@ -1,0 +1,20 @@
+id: rapid-technology-assessments
+title: Rapid Technology Assessments
+short_description: Introductions to technology areas for policymakers.
+long_description: >-
+  Each assessment uses evidence and expert insight to set out recent
+  developments in a technology, its potential applications and opportunities
+  for government, and its challenges and risks. Past topics include robotics,
+  humanoids, fusion energy and advanced composites.
+type: resource
+groups: [tools]
+scope: public-sector
+tags: [emerging-technology]
+professions: [architecture]
+owner:
+  organisation: Government Office for Science
+applies_to: Policymakers and technology leaders making strategic decisions about emerging technologies.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/collections/rapid-technology-assessments

@@ -6,9 +6,9 @@ long_description: >-
   real services and can be tested with users before any production code is
   written. You don't need to be an experienced developer to use it.
 type: product
+groups: [tools]
 scope: public-sector
-tags: [service-design, accessibility, design]
-professions: [user-centred-design, product-and-delivery]
+tags: [accessibility, design, service-design]
 owner:
   organisation: Government Digital Service
 applies_to: Designers and teams prototyping government services and testing them with users.

@@ -6,9 +6,9 @@ long_description: >-
   GOV.UK and MoJ design patterns, and receive submissions securely. It is
   available to teams across the Ministry of Justice and its agencies.
 type: product
+groups: [tools]
 scope: organisation
-tags: [service-design, accessibility]
-professions: [user-centred-design, product-and-delivery]
+tags: [accessibility, service-design]
 owner:
   organisation: Ministry of Justice
 applies_to: Teams in the Ministry of Justice and its agencies.

@@ -1,0 +1,22 @@
+id: data-and-ai-ethics-framework
+title: Data and AI Ethics Framework
+short_description: Guidance for public sector organisations on how to use data and data-driven technologies responsibly.
+long_description: >-
+  It sets out principles and activities for developing, buying and using data
+  and AI responsibly: respecting privacy, promoting fairness and protecting
+  people, communities and society from harm. It applies to any project
+  involving data, data-driven technologies, AI, automated decision-making or
+  algorithmic tools.
+type: guidance
+groups: [tools, methods]
+scope: public-sector
+tags: [ai, data, ethics]
+professions: [architecture, engineering]
+owner:
+  organisation: Government Digital Service
+applies_to: Public servants working on projects that collect, share or use data, or that use AI or algorithmic tools.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/data-ethics-framework/data-and-ai-ethics-framework
+related: [automated-decision-making-ethics-framework]

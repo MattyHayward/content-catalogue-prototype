@@ -6,8 +6,9 @@ long_description: >-
   including how teams build, deploy and run services on HMCTS platforms. It is
   a starting point for engineers joining or working with HMCTS.
 type: standard
+groups: [rules, tools, methods]
 scope: organisation
-tags: [software-development, devops, hosting, open-source]
+tags: [devops, hosting, open-source, software-development]
 professions: [engineering, it-operations]
 owner:
   organisation: HM Courts & Tribunals Service

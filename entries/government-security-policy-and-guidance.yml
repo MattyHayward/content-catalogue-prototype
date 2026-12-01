@@ -1,0 +1,19 @@
+id: government-security-policy-and-guidance
+title: "UK Government Security: policy, standards and guidance"
+short_description: Search and filter the security policies, standards, guidance and strategies published across government
+long_description: >-
+  The archive on security.gov.uk can be filtered by category, from policy and
+  standards to country-specific guidance, and by date, and searched by title
+  or full text.
+type: resource
+groups: [rules, methods]
+scope: government
+tags: [security]
+professions: [architecture, it-operations]
+owner:
+  organisation: Government Security Group
+applies_to: Security advisers and technology teams in government organisations.
+source:
+  type: external
+  name: Government Security
+  path: https://www.security.gov.uk/policy-and-guidance/

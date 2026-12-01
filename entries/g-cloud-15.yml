@@ -1,0 +1,20 @@
+id: g-cloud-15
+title: G-Cloud 15
+short_description: Helps the public sector buy cloud-based computing services such as hosting, software and support. This includes off-the-shelf and pay as you go solutions.
+long_description: >-
+  G-Cloud 15 replaced G-Cloud 14 and runs from August 2026 to February 2028.
+  It is an open framework under the Procurement Act 2023, run by the
+  Government Commercial Agency.
+type: product
+groups: [rules, tools, methods]
+scope: public-sector
+tags: [cloud, hosting, procurement]
+professions: [architecture, engineering, it-operations]
+owner:
+  organisation: Government Commercial Agency
+applies_to: Central government, local authorities, health, education, blue light services, charities, devolved administrations and British overseas territories.
+source:
+  type: external
+  name: Government Commercial Agency
+  path: https://www.gca.gov.uk/agreements/RM1557.15
+related: [cloud-first-policy]

@@ -6,9 +6,10 @@ long_description: >-
   Archives' websites and services, consistent with its brand and accessible to
   all users.
 type: resource
+groups: [tools]
 scope: organisation
-tags: [service-design, accessibility, design]
-professions: [user-centred-design, engineering]
+tags: [accessibility, design, service-design]
+professions: [engineering]
 owner:
   organisation: The National Archives
 applies_to: Teams building The National Archives' websites and services.

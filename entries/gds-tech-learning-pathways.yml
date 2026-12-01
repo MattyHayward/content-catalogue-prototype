@@ -1,0 +1,19 @@
+id: gds-tech-learning-pathways
+title: GDS Technology Community learning pathways
+short_description: Guidance on learning and development for GDS technologists
+long_description: >-
+  It brings together the GDS technology community's knowledge and resources as
+  curated guides, organised by topic, technology and level, with career paths
+  and ways of learning.
+type: resource
+groups: [tools]
+scope: organisation
+tags: [careers, communities]
+professions: [architecture, engineering, it-operations]
+owner:
+  organisation: Government Digital Service
+applies_to: Technologists at GDS. Others can use it as an example for their own learning paths.
+source:
+  type: external
+  name: GitHub
+  path: https://github.com/alphagov/gds-tech-learning-pathway

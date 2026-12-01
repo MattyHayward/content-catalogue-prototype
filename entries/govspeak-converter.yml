@@ -6,9 +6,9 @@ long_description: >-
   content into Govspeak and previews how it will look, which helps publishers
   prepare content before it goes into the publishing applications.
 type: product
+groups: [tools]
 scope: government
 tags: [design]
-professions: [user-centred-design]
 owner:
   organisation: Government Digital Service
 applies_to: Publishers preparing content for GOV.UK.

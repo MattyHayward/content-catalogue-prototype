@@ -7,9 +7,10 @@ long_description: >-
   users find what they need from government. Departments use it to decide
   whether new content or a new site should go on GOV.UK.
 type: standard
+groups: [rules]
 scope: public-sector
 tags: [service-design]
-professions: [user-centred-design, product-and-delivery]
+professions: [architecture]
 owner:
   organisation: Government Digital Service
 applies_to: Government organisations deciding whether content or a service belongs on GOV.UK.

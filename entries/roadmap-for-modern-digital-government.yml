@@ -6,9 +6,10 @@ long_description: >-
   systems, data and skills behind them, with the commitments departments and
   the centre of government will deliver against.
 type: strategy
+groups: [rules, methods]
 scope: public-sector
-tags: [strategy, ai, data, cloud]
-professions: [architecture, engineering, it-operations, data, product-and-delivery]
+tags: [ai, cloud, data, strategy]
+professions: [architecture, engineering, it-operations]
 owner:
   organisation: Government Digital Service
 applies_to: Government organisations delivering its commitments, and anyone interested in how public services will change.

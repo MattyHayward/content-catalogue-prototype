@@ -1,0 +1,22 @@
+id: enterprise-architecture-principles
+title: Enterprise Architecture Principles
+short_description: Nine principles to inform decisions on how government designs and delivers services, technology and data
+long_description: >-
+  They run from creating measurable public value and designing around users,
+  outcomes and place, through knowing your estate, reuse and treating data as
+  shared national infrastructure, to being secure, AI-ready and well governed.
+  They are an alpha draft for central, regional and local government, and
+  explain how they relate to existing standards.
+type: principles
+groups: [rules]
+scope: public-sector
+tags: [ai, data, open-standards, security, strategy]
+professions: [architecture, engineering]
+owner:
+  organisation: Government Digital Service
+applies_to: Architects and technology leaders in central, regional and local government.
+source:
+  type: external
+  name: Government Digital Service
+  path: https://architecture.cddo.cabinetoffice.gov.uk/guidance/principles.html
+related: [enterprise-architecture-resources]

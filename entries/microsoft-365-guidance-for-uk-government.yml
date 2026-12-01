@@ -1,0 +1,20 @@
+id: microsoft-365-guidance-for-uk-government
+title: Microsoft 365 Guidance for UK Government
+short_description: The Microsoft 365 Guidance for UK government is a set of recommended configurations for UK government organisations using Microsoft 365
+long_description: >-
+  Produced by Microsoft with the Central Digital and Data Office and the NCSC,
+  it explains how to configure Microsoft 365 for a secure and interoperable
+  experience for civil servants working at OFFICIAL. Check when each part was
+  published, as later changes to the platform may not be reflected.
+type: guidance
+groups: [methods]
+scope: government
+tags: [cloud, end-user-devices, security]
+professions: [architecture, it-operations]
+owner:
+  organisation: Government Digital Service
+applies_to: IT professionals who administer Microsoft 365 for UK government organisations or their partners.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/guidance/microsoft-365-guidance-for-uk-government

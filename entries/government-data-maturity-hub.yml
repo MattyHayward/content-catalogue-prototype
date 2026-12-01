@@ -1,0 +1,19 @@
+id: government-data-maturity-hub
+title: Government data maturity hub
+short_description: Data Maturity Assessment and Management for Government supports public sector organisations to measure, improve and maintain the health of their data ecosystems
+long_description: >-
+  It holds the Data Maturity Assessment for Government framework, and guidance
+  on delivering an assessment with its objectives and resources. A new version
+  of the framework is being developed.
+type: method
+groups: [tools]
+scope: public-sector
+tags: [data, governance-and-assurance]
+professions: [architecture]
+owner:
+  organisation: Government Digital Service
+applies_to: Government and public sector organisations measuring and improving how they manage and use data.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/collections/data-maturity-assessment-for-government

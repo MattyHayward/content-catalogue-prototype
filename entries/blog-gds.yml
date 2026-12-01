@@ -9,11 +9,11 @@ type: blog
 primary: true
 scope: government
 tags: [strategy, service-design]
-professions: [architecture, engineering, it-operations, data, cyber-security, product-and-delivery, user-centred-design]
+professions: [architecture, engineering, it-operations]
 owner:
   organisation: Government Digital Service
 applies_to: Anyone interested in GDS's work and in digital government.
 source:
   type: external
-  name: Government Digital Service
+  name: GOV.UK Blogs
   path: https://gds.blog.gov.uk/

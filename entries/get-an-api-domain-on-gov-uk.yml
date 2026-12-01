@@ -1,0 +1,20 @@
+id: get-an-api-domain-on-gov-uk
+title: Get an API domain on GOV.UK
+short_description: Contact the Central Digital and Data Office (CDDO) to get a domain for your API on GOV.UK.
+long_description: >-
+  Your API should meet the API technical and data standards before you apply.
+  The guidance explains what you need first, such as appointing a domain name
+  administrator and choosing a DNS provider, and how to apply.
+type: guidance
+groups: [methods]
+scope: government
+tags: [api, hosting]
+professions: [engineering, it-operations]
+owner:
+  organisation: Government Digital Service
+applies_to: Central government teams publishing APIs.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/guidance/get-an-api-domain-on-govuk
+related: [api-technical-and-data-standards]

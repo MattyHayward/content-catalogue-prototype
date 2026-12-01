@@ -1,0 +1,21 @@
+id: caf-for-local-government
+title: Cyber Assessment Framework (CAF) for local government
+short_description: Guidance for councils in England to assess their cyber resilience.
+long_description: >-
+  MHCLG has adapted the NCSC's Cyber Assessment Framework for local
+  government. The guidance takes councils through understanding the CAF and
+  preparing for it, then using it to assess and improve their cyber
+  resilience.
+type: standard
+groups: [rules, methods]
+scope: public-sector
+tags: [governance-and-assurance, security]
+professions: [architecture, it-operations]
+owner:
+  organisation: Ministry of Housing, Communities and Local Government
+applies_to: Councils in England.
+source:
+  type: external
+  name: Government Security
+  path: https://www.security.gov.uk/policy-and-guidance/cyber-assessment-framework-caf-for-local-government/
+related: [cyber-assessment-framework, local-digital]

@@ -6,10 +6,11 @@ long_description: >-
   use, from code review and continuous delivery to hosting, monitoring and
   incident management. It is written for GDS, and is a useful reference for
   teams elsewhere in government.
-type: guidance
+type: standard
+groups: [rules, methods]
 scope: organisation
-tags: [software-development, devops, hosting, monitoring, incident-management, security, open-source]
-professions: [engineering, architecture, it-operations]
+tags: [devops, hosting, incident-management, monitoring, open-source, security, software-development]
+professions: [architecture, engineering, it-operations]
 owner:
   organisation: Government Digital Service
   team: GDS Way Forum

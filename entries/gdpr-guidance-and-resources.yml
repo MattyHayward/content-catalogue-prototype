@@ -7,10 +7,11 @@ long_description: >-
   accountability and data protection impact assessments. It also offers
   checklists and templates to help organisations put compliance into practice.
 type: guidance
+groups: [methods]
 primary: true
 scope: public-sector
 tags: [data, security]
-professions: [data, cyber-security, product-and-delivery, architecture]
+professions: [architecture]
 owner:
   organisation: Information Commissioner's Office
 applies_to: Any organisation processing personal data in the UK, including public sector bodies.

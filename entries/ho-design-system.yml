@@ -6,9 +6,10 @@ long_description: >-
   for Home Office services, including the internal tools staff use for
   casework.
 type: resource
+groups: [tools]
 scope: organisation
-tags: [service-design, accessibility, design]
-professions: [user-centred-design, engineering]
+tags: [accessibility, design, service-design]
+professions: [engineering]
 owner:
   organisation: Home Office
 applies_to: Teams designing and building Home Office services, both public-facing and internal.

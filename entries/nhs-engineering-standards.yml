@@ -6,9 +6,10 @@ long_description: >-
   engineering principles and standards, delivery practices and the tools they
   use. It is published openly on GitHub Pages.
 type: standard
+groups: [rules]
 scope: organisation
-tags: [software-development, devops]
-professions: [engineering, product-and-delivery, it-operations]
+tags: [devops, software-development]
+professions: [engineering, it-operations]
 owner:
   organisation: NHS Business Services Authority
 applies_to: Digital teams at the NHS Business Services Authority.

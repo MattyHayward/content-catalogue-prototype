@@ -1,0 +1,21 @@
+id: access-free-address-data-using-addressbase
+title: Access free address data using AddressBase
+short_description: Use free property and street information to add geospatial data to your projects and comply with the UPRN standard.
+long_description: >-
+  Public sector organisations must use the Unique Property Reference Number
+  (UPRN) standard to identify places in the UK. The guidance explains how to
+  access Ordnance Survey AddressBase data for free, so that data sets can be
+  cross-referenced with fewer errors.
+type: guidance
+groups: [tools, methods]
+scope: public-sector
+tags: [data, open-standards]
+professions: [architecture, engineering]
+owner:
+  organisation: Government Digital Service
+applies_to: Public sector teams that use address, property or street data.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/guidance/access-free-address-data-using-addressbase
+related: [open-standards-for-government-data-and-technology]

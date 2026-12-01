@@ -1,0 +1,20 @@
+id: cyber-security-and-resilience-bill
+title: Cyber Security and Resilience Bill
+short_description: The Cyber Security and Resilience (Network and Information Systems) Bill proposes new laws to improve UK cyber defences and protect our essential public services.
+long_description: >-
+  Introduced to Parliament in November 2025, the Bill reforms and adds to the
+  Network and Information Systems (NIS) Regulations 2018. The collection holds
+  its supporting documents and factsheets, the policy statement, the research
+  behind it and the existing regulations.
+type: policy
+groups: [rules]
+scope: public-sector
+tags: [incident-management, security]
+professions: [architecture, it-operations]
+owner:
+  organisation: Government Cyber Unit
+applies_to: Organisations that run or support essential and digital services, including in the public sector.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/collections/cyber-security-and-resilience-bill

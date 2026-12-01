@@ -1,0 +1,20 @@
+id: operational-technology
+title: Operational Technology
+short_description: Making sense of cyber security in OT environments.
+long_description: >-
+  Operational technology interfaces with the physical world, and includes
+  industrial control systems (ICS) and SCADA. The collection explains its
+  cyber security risks and how to manage them, including principles for
+  connecting OT securely.
+type: principles
+groups: [rules, methods]
+scope: public-sector
+tags: [legacy, security]
+professions: [architecture, it-operations]
+owner:
+  organisation: National Cyber Security Centre
+applies_to: Organisations that run operational technology, and the people who secure it.
+source:
+  type: external
+  name: National Cyber Security Centre
+  path: https://www.ncsc.gov.uk/collection/operational-technology

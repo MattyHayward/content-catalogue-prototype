@@ -1,0 +1,20 @@
+id: software-security-code-of-practice-implementation-guidance
+title: "Software Security Code of Practice: implementation guidance"
+short_description: Helps technology vendors to develop solutions that demonstrate conformance with the Software Security Code of Practice.
+long_description: >-
+  For each principle in the code, it suggests outcome-based approaches that
+  organisations that develop or sell software can use to show that security is
+  built into their software, rather than a costed extra.
+type: guidance
+groups: [methods]
+scope: public-sector
+tags: [security, software-development]
+professions: [engineering]
+owner:
+  organisation: National Cyber Security Centre
+applies_to: Organisations that develop or sell software, including to the public sector.
+source:
+  type: external
+  name: National Cyber Security Centre
+  path: https://www.ncsc.gov.uk/collection/software-security-code-of-practice-implementation-guidance
+related: [cyber-security-codes-of-practice]

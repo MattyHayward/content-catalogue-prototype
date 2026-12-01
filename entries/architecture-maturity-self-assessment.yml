@@ -1,0 +1,21 @@
+id: architecture-maturity-self-assessment
+title: Architecture maturity self-assessment
+short_description: Take an honest look at how your architecture practice works today, agree where you want to get to and find the areas to focus on next
+long_description: >-
+  The anonymous, self-guided assessment takes around 20 to 30 minutes and
+  gives tailored results at the end. Teams can share their results
+  anonymously, to help the centre of government see how architecture maturity
+  varies and where to focus its guidance and support.
+type: method
+groups: [tools]
+scope: government
+tags: [governance-and-assurance, strategy]
+professions: [architecture]
+owner:
+  organisation: Government Digital Service
+applies_to: Departments and teams that want to assess and improve their architecture practice.
+source:
+  type: external
+  name: Government Digital Service
+  path: https://architecture.cddo.cabinetoffice.gov.uk/Tools/arch_self_assessment.html
+related: [enterprise-architecture-resources]

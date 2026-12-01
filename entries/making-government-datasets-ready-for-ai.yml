@@ -1,0 +1,20 @@
+id: making-government-datasets-ready-for-ai
+title: Guidelines and best practices for making government datasets ready for AI
+short_description: Guidelines and best practices that will help make government datasets ready for AI and unlock the full potential of artificial intelligence.
+long_description: >-
+  It explains how the quality, structure and governance of government data
+  decide whether AI can be used effectively, safely and legitimately, and what
+  teams can do to make their datasets accessible, consistent, high quality and
+  trustworthy.
+type: guidance
+groups: [methods]
+scope: public-sector
+tags: [ai, data]
+professions: [architecture, engineering]
+owner:
+  organisation: Government Digital Service
+applies_to: Teams in government that own, manage or publish datasets that AI may use.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/making-government-datasets-ready-for-ai/guidelines-and-best-practices-for-making-government-datasets-ready-for-ai

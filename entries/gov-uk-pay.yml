@@ -7,10 +7,11 @@ long_description: >-
   without writing code. GOV.UK Pay handles PCI compliance, so services don't
   have to.
 type: product
+groups: [tools]
 primary: true
 scope: government
-tags: [api, service-design, security]
-professions: [engineering, product-and-delivery]
+tags: [api, security, service-design]
+professions: [engineering]
 owner:
   organisation: Government Digital Service
 applies_to: Central government, local councils, the NHS and police services that take payments from the public.

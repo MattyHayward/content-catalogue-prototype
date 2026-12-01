@@ -1,0 +1,21 @@
+id: metadata-standards-for-sharing-and-publishing-data
+title: Metadata standards for sharing and publishing data
+short_description: The Data Standards Authority has published standards and guidance on how to improve data sharing across government.
+long_description: >-
+  The standards set out how to use metadata to describe data shared within
+  government, data assets in a data catalogue, tabular data for publishing and
+  CSV data. The guidance covers recording information about shared data sets
+  and critical data assets, and publishing tabular data.
+type: standard
+groups: [rules]
+scope: public-sector
+tags: [data, open-standards]
+professions: [architecture, engineering]
+owner:
+  organisation: Government Digital Service
+applies_to: Teams in government that share, catalogue or publish data.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/collections/metadata-standards-for-sharing-and-publishing-data
+related: [identifying-and-recording-critical-data-assets]

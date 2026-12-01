@@ -1,0 +1,19 @@
+id: government-security-classifications-policy
+title: Government Security Classifications Policy
+short_description: How the government classifies information assets to ensure they are appropriately protected.
+long_description: >-
+  It sets out three classification tiers, OFFICIAL, SECRET and TOP SECRET,
+  each with protective security controls and baseline behaviours proportionate
+  to the impact of a compromise and the interest expected from threat actors.
+type: policy
+groups: [rules]
+scope: government
+tags: [data, security]
+professions: [architecture, engineering, it-operations]
+owner:
+  organisation: Cabinet Office
+applies_to: Government organisations, and the partners and suppliers who handle government information.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/government-security-classifications/government-security-classifications-policy-html

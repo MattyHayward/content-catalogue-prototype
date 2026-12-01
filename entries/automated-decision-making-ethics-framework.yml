@@ -1,0 +1,21 @@
+id: automated-decision-making-ethics-framework
+title: Ethics, Transparency and Accountability Framework for Automated Decision-Making
+short_description: Guidance for public sector organisations on how to use automated or algorithmic decision-making systems in a safe, sustainable and ethical way.
+long_description: >-
+  It offers a concise, practical framework in place of guidance that can be
+  lengthy, complex and abstract, responding to the Committee on Standards in
+  Public Life's call for clearer guidance on using AI ethically in the public
+  sector.
+type: guidance
+groups: [tools]
+scope: government
+tags: [ai, data, ethics]
+professions: [architecture, engineering]
+owner:
+  organisation: Department for Science, Innovation and Technology
+applies_to: Public sector organisations using, or planning to use, automated or algorithmic decision-making.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/ethics-transparency-and-accountability-framework-for-automated-decision-making/ethics-transparency-and-accountability-framework-for-automated-decision-making
+related: [data-and-ai-ethics-framework]

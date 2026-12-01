@@ -1,0 +1,19 @@
+id: digital-readiness-check
+title: Digital Readiness Check
+short_description: These questions are for use by policymakers and others working in multidisciplinary teams on new policies or initiatives in government.
+long_description: >-
+  The questions help make sure new and existing policy can be put into
+  practice through modern digital channels, starting with clear, simple and
+  unambiguous rules, and policy and legislation designed with users.
+type: method
+groups: [tools]
+scope: government
+tags: [data, service-design, strategy]
+professions: [architecture]
+owner:
+  organisation: Government Digital Service
+applies_to: Policymakers, and the multidisciplinary teams working with them on new policies or initiatives.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/digital-readiness-check/digital-readiness-check

@@ -9,11 +9,11 @@ type: blog
 primary: true
 scope: government
 tags: [strategy, data, careers]
-professions: [architecture, data, product-and-delivery]
+professions: [architecture]
 owner:
   organisation: Government Digital Service
 applies_to: People in the Government Digital and Data profession, and anyone interested in digital and data across government.
 source:
   type: external
-  name: Government Digital Service
+  name: GOV.UK Blogs
   path: https://cddo.blog.gov.uk/

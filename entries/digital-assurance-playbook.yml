@@ -1,0 +1,22 @@
+id: digital-assurance-playbook
+title: Digital Assurance Playbook
+short_description: This playbook outlines changes to how the UK government manages digital and technology spending and assurance. The changes come into effect on 1 April 2026.
+long_description: >-
+  Functional controls changed from 1 April 2026, in line with the Office for
+  Value for Money's Controls Report. The playbook helps delivery
+  professionals, digital assurers and others understand the new controls and
+  get the most from digital assurance, alongside other technical and delivery
+  guidance.
+type: guidance
+groups: [rules, methods]
+scope: government
+tags: [procurement, spend-controls, governance-and-assurance]
+professions: [architecture, engineering, it-operations]
+owner:
+  organisation: Department for Digital, Culture, Media & Sport
+applies_to: Delivery professionals, digital assurers and spending teams in central government.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/digital-assurance-playbook/digital-assurance-playbook
+related: [technology-code-of-practice]

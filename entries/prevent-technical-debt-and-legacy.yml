@@ -6,9 +6,10 @@ long_description: >-
   ownership, funding for ongoing maintenance and keeping technology up to
   date, so products don't drift into becoming legacy.
 type: guidance
+groups: [methods]
 scope: public-sector
-tags: [software-development, devops, strategy, legacy]
-professions: [engineering, architecture, product-and-delivery, it-operations]
+tags: [devops, legacy, software-development, strategy]
+professions: [architecture, engineering, it-operations]
 owner:
   organisation: Government Digital Service
 applies_to: Teams building and running government digital products and services, which need a legacy-proofing plan.

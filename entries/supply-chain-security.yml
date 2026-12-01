@@ -1,0 +1,19 @@
+id: supply-chain-security
+title: Supply chain security guidance
+short_description: Advice to help improve supply chain security for organisations relying on suppliers to deliver products, systems, and services.
+long_description: >-
+  Its 12 principles help organisations establish effective control and
+  oversight of their supply chain. It is not written for organisations with
+  national security, high assurance, requirements.
+type: guidance
+groups: [methods]
+scope: public-sector
+tags: [procurement, security]
+professions: [architecture, it-operations]
+owner:
+  organisation: National Cyber Security Centre
+applies_to: Organisations that rely on suppliers for products, systems and services.
+source:
+  type: external
+  name: National Cyber Security Centre
+  path: https://www.ncsc.gov.uk/collection/supply-chain-security

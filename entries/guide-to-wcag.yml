@@ -1,0 +1,20 @@
+id: guide-to-wcag
+title: A guide to WCAG
+short_description: An overview of the Web Content Accessibility Guidelines (WCAG) 2.2 AA standard, to help you make websites, documents and apps that everyone can use
+long_description: >-
+  Previously known as the WCAG Primer, it explains the standard's requirements
+  in plain language and who they help: people with impairments to their
+  vision, hearing, movement, or thinking and understanding.
+type: guidance
+groups: [rules]
+scope: public-sector
+tags: [accessibility, design]
+professions: [engineering]
+owner:
+  organisation: Government Digital Service
+applies_to: Anyone making or checking public sector websites, documents and apps.
+source:
+  type: external
+  name: Government Digital Service
+  path: https://alphagov.github.io/guide-to-wcag/
+related: [accessibility-requirements-for-public-sector-bodies]

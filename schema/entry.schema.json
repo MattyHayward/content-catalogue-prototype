@@ -6,7 +6,7 @@
   "additionalProperties": false,
   "required": [
     "id", "title", "short_description", "long_description",
-    "type", "scope", "tags", "professions", "owner", "source"
+    "type", "scope", "tags", "owner", "source"
   ],
   "properties": {
     "id": { "$ref": "#/$defs/id" },
@@ -14,6 +14,7 @@
     "short_description": { "type": "string", "minLength": 1, "maxLength": 180 },
     "long_description": { "type": "string", "minLength": 1, "maxLength": 1200 },
     "type": { "$ref": "#/$defs/key" },
+    "groups": { "$ref": "#/$defs/keys" },
     "primary": { "type": "boolean", "default": false },
     "scope": { "$ref": "#/$defs/key" },
     "tags": { "$ref": "#/$defs/keys" },
@@ -25,6 +26,7 @@
       "uniqueItems": true,
       "items": { "$ref": "#/$defs/id" }
     },
+    "layout": { "const": "generic" },
     "version": { "type": "string", "minLength": 1, "maxLength": 40 },
     "links": {
       "type": "array",

@@ -1,0 +1,20 @@
+id: ai-resources-for-the-public-sector
+title: Artificial intelligence resources for the public sector
+short_description: Guidance on using AI safely, effectively and securely for government and public sector organisations
+long_description: >-
+  It gathers the AI Playbook, the AI Insights series, the cross-government AI
+  community of practice and the findings of the Microsoft 365 Copilot
+  experiment, along with free AI training on Civil Service Learning.
+type: resource
+groups: [tools, methods]
+scope: public-sector
+tags: [ai]
+professions: [architecture, engineering]
+owner:
+  organisation: Government Digital Service
+applies_to: Anyone working in the public sector who uses, buys or builds AI.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/collections/artificial-intelligence-resources-for-the-public-sector
+related: [ai-playbook, ai-insights-series]

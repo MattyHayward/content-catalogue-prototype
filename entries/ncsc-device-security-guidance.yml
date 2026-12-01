@@ -1,0 +1,20 @@
+id: ncsc-device-security-guidance
+title: Device security guidance
+short_description: Advice for organisations on choosing, configuring and using mobile phones, tablets, laptops, desktops and other connected devices securely.
+long_description: >-
+  It answers the questions that come up when securing an organisation's
+  devices: which devices to buy, how to configure them and what security
+  software to put on them.
+type: guidance
+groups: [methods]
+scope: public-sector
+tags: [end-user-devices, security]
+professions: [it-operations]
+owner:
+  organisation: National Cyber Security Centre
+applies_to: IT teams choosing, configuring and managing devices for their organisation.
+source:
+  type: external
+  name: National Cyber Security Centre
+  path: https://www.ncsc.gov.uk/collection/device-security-guidance
+related: [example-byod-mobiles-policy]

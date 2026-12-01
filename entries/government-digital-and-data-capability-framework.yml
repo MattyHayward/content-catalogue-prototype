@@ -7,10 +7,11 @@ long_description: >-
   Use it to write job descriptions, plan career progression and identify
   learning needs.
 type: guidance
+groups: [methods]
 primary: true
 scope: public-sector
 tags: [careers]
-professions: [architecture, engineering, it-operations, data, cyber-security, product-and-delivery, user-centred-design]
+professions: [architecture, engineering, it-operations]
 owner:
   organisation: Government Digital Service
 applies_to: People in digital and data roles across government, and those recruiting or managing them.
