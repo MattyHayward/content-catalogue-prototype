@@ -1,0 +1,22 @@
+id: cyber-governance-code-of-practice
+title: Cyber Governance Code of Practice
+short_description: This Code of Practice and wider governance package shows boards and directors how to manage digital risks and protect their businesses and organisations from cyber attacks.
+long_description: >-
+  The code sets out the most important actions that boards and directors are
+  responsible for in governing cyber risk, under five principles: risk
+  management, strategy, people, incident planning, response and recovery, and
+  assurance and oversight. It is supported by the NCSC's Cyber Governance
+  Training and Cyber Security Toolkit for Boards, and sets the baseline that
+  the other cyber security codes of practice build on.
+type: standard
+groups: [rules, methods]
+scope: public-sector
+tags: [governance-and-assurance, security]
+owner:
+  organisation: Government Cyber Unit
+applies_to: Boards and directors of medium and large organisations, public and private, rather than the people who manage cyber security day to day.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/cyber-governance-code-of-practice/cyber-governance-code-of-practice
+related: [software-security-code-of-practice, ai-cyber-security-code-of-practice, cyber-assessment-framework]

@@ -1,0 +1,22 @@
+id: software-security-code-of-practice
+title: Software Security Code of Practice
+short_description: This Code of Practice sets out expectations for the security and resilience of software.
+long_description: >-
+  The voluntary code has 14 principles, in four themes, that software vendors
+  are expected to meet to reduce the likelihood and impact of software supply
+  chain attacks and other software resilience incidents. A senior responsible
+  owner is accountable for meeting them. It was co-designed with the NCSC and
+  is read alongside the Cyber Governance Code of Practice.
+type: standard
+groups: [rules, methods]
+scope: public-sector
+tags: [security, software-development]
+professions: [architecture, engineering]
+owner:
+  organisation: Government Cyber Unit
+applies_to: Organisations that develop or sell software to businesses and other organisations, including the public sector, and the organisations that buy it.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/software-security-code-of-practice/software-security-code-of-practice
+related: [software-security-code-of-practice-implementation-guidance, cyber-governance-code-of-practice, supply-chain-security]

@@ -1,0 +1,23 @@
+id: delivering-the-data-maturity-assessment
+title: "Delivering the Data Maturity Assessment: objectives and resources"
+short_description: The objectives and supporting resources assist organisations to understand, plan and deliver an assessment for the first year goals.
+long_description: >-
+  It takes leaders and teams through a first assessment of a strategically
+  important part of their organisation using the Data Maturity Assessment for
+  Government: planning it, recording maturity levels, communicating the
+  results, and reviewing them against the organisation's objectives to
+  prioritise improvements. The resources are light-touch, with options,
+  considerations and simple tools.
+type: method
+groups: [methods]
+scope: public-sector
+tags: [data, governance-and-assurance]
+professions: [architecture]
+owner:
+  organisation: Government Digital Service
+applies_to: Leaders and teams in government and the public sector planning and delivering a data maturity assessment.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/delivering-a-data-maturity-assessment-objectives-and-resources/delivering-the-data-maturity-assessment-objectives-and-resources
+related: [data-maturity-assessment-for-government]

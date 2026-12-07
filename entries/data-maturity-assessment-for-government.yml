@@ -1,0 +1,22 @@
+id: data-maturity-assessment-for-government
+title: "Data Maturity Assessment for Government: Framework"
+short_description: The Data Maturity Assessment framework is the foundation for measuring, improving and maintaining the health and strength of an organisation’s data ecosystem.
+long_description: >-
+  It is a self-assessment framework of 10 topics and six themes, arranged in
+  rows that each have five maturity levels. Organisations gather evidence to
+  find their current level for each row. Government Functional Standard GovS
+  005: Digital directs organisations in its scope to assess their data
+  maturity regularly. A new version of the framework is being developed.
+type: guidance
+groups: [rules, methods]
+scope: public-sector
+tags: [data, governance-and-assurance]
+professions: [architecture]
+owner:
+  organisation: Government Digital Service
+applies_to: Government and public sector organisations measuring and improving how they manage and use data.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/collections/data-maturity-assessment-for-government
+related: [delivering-the-data-maturity-assessment, govs-005]

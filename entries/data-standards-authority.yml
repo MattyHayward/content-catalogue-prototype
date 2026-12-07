@@ -5,8 +5,7 @@ long_description: >-
   Set up in April 2020 to improve cross-government coordination on data
   standards, the DSA works with experts across the public sector, devolved
   administrations, industry and academia on interoperability problems that
-  common standards can solve. The collection covers its strategy, operating
-  model and current projects.
+  common standards can solve.
 type: resource
 groups: [rules, tools]
 scope: public-sector
@@ -18,5 +17,5 @@ applies_to: Public sector organisations that share data, and the people who choo
 source:
   type: external
   name: GOV.UK
-  path: https://www.gov.uk/government/collections/data-standards-authority
+  path: https://www.gov.uk/government/groups/data-standards-authority
 related: [data-standards-catalogue]

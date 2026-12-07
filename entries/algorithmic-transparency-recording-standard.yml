@@ -1,11 +1,8 @@
 id: algorithmic-transparency-recording-standard
-title: Algorithmic Transparency Recording Standard Hub
-short_description: The Government Digital Service (GDS) is helping public sector organisations provide clear information about how and why they are using algorithmic tools.
+title: Algorithmic Transparency Recording Standard
+short_description: Helping public sector organisations provide clear information about how and why they are using algorithmic tools.
 long_description: >-
-  The hub holds the ATRS template, guidance on completing it, the scope and
-  exemptions policy for its mandatory use, and a repository of published
-  records. The standard gives organisations a consistent way to be open about
-  how algorithmic tools support their decisions.
+  The Algorithmic Transparency Recording Standard (ATRS) enables public sector organisations to publish information about the algorithmic tools they are using and why they are using them.
 type: standard
 groups: [tools, methods]
 scope: government
@@ -17,4 +14,4 @@ applies_to: Public sector organisations using algorithmic tools. Central governm
 source:
   type: external
   name: GOV.UK
-  path: https://www.gov.uk/government/collections/algorithmic-transparency-recording-standard-hub
+  path: https://www.gov.uk/government/publications/guidance-for-organisations-using-the-algorithmic-transparency-recording-standard/algorithmic-transparency-recording-standard-guidance-for-public-sector-bodies

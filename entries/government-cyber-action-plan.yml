@@ -1,0 +1,24 @@
+id: government-cyber-action-plan
+title: Government Cyber Action Plan
+short_description: How government will rapidly improve the cyber security and resilience of public services.
+long_description: >-
+  It sets out how government will take risk-led action on cyber security and
+  resilience, with clear accountability, mandatory requirements and central
+  support, driven by the new Government Cyber Unit. It covers accountability,
+  support, services, response and recovery, and skills, and is delivered in
+  three phases to 2029 and beyond. It holds the public sector to standards
+  equivalent to those the Cyber Security and Resilience Bill sets for
+  essential and digital services.
+type: strategy
+groups: [rules]
+scope: public-sector
+tags: [incident-management, security, strategy]
+professions: [architecture, engineering, it-operations]
+owner:
+  organisation: Government Cyber Unit
+applies_to: Government departments, their arm's-length bodies and wider public sector organisations.
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/government/publications/government-cyber-action-plan/government-cyber-action-plan
+related: [roadmap-for-modern-digital-government, govassure, cyber-security-standard]
