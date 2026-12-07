@@ -59,9 +59,33 @@ Every source has a `type`, a `name` (where it is published, for example
 
 | `type` | `path` | Other fields | The site |
 | --- | --- | --- | --- |
-| `external` | The `https://` address where it is published | | Lists the entry, and its card links straight to the address. There is no page for it on the site, unless it is a tool with `links`. |
+| `external` | The `https://` address where it is published | `parts` (optional, see below) | Lists the entry, and its card links straight to the address. There is no page for it on the site, unless it is a tool with `links`. |
 | `repo` | The GitHub repository, as `owner/name` | `branch` (default `main`), `directory` (optional), `ref` (optional tag or commit to pin) | Syncs the repository and serves its pages under `/<id>/`. The repository can use the `guidance.yml` format or be a tech-docs site. A tech-docs site is read from the repository root, so leave out `directory`. |
 | `hosted` | A directory under `content/` with a `guidance.yml` | | As `repo`, but the content is held here. |
+
+### Parts of an external source
+
+The site keeps a copy of an external source's text for search, and links
+each answer to the page it comes from. Where the text is spread over pages
+that the source's own page only links to, list them as `parts`, each with an
+`https://` `path` and optionally a `title` (else the page's own title is
+used):
+
+```yaml
+source:
+  type: external
+  name: GOV.UK
+  path: https://www.gov.uk/guidance/the-technology-code-of-practice
+  parts:
+    - path: https://www.gov.uk/guidance/define-user-needs
+      title: "1. Define user needs"
+```
+
+GOV.UK's own structure is followed without listing it: a publication's HTML
+documents, a collection's documents, the Service Manual's topics and guides,
+and the Service Standard's points, down to two levels below the source or a
+part. Link straight to a single document instead when it is all the entry
+needs. PDFs are not read.
 
 Pinning a `repo` source with `ref` means changes in that repository only
 reach the site when this repository is updated to a new `ref`, and so only

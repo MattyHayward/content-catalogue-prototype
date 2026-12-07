@@ -12,6 +12,7 @@ groups: [rules, methods]
 scope: public-sector
 tags: [accessibility, cloud, open-source, open-standards, procurement, security, spend-controls, sustainability]
 professions: [architecture, engineering, it-operations]
+status: draft
 owner:
   organisation: Government Digital Service
 applies_to: Government organisations designing, building or buying technology, including spending assessed through spend controls.

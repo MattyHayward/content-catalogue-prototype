@@ -18,4 +18,30 @@ source:
   type: external
   name: GOV.UK
   path: https://www.gov.uk/guidance/the-technology-code-of-practice
+  parts:
+    - path: https://www.gov.uk/guidance/define-user-needs
+      title: "1. Define user needs"
+    - path: https://www.gov.uk/guidance/make-things-accessible
+      title: "2. Make things accessible and inclusive"
+    - path: https://www.gov.uk/guidance/be-open-and-use-open-source
+      title: "3. Be open and use open source"
+    - path: https://www.gov.uk/guidance/make-use-of-open-standards
+      title: "4. Make use of open standards"
+    - path: https://www.gov.uk/guidance/use-cloud-first
+      title: "5. Use cloud first"
+    - path: https://www.gov.uk/guidance/make-things-secure
+      title: "6. Make things secure"
+    - path: https://www.gov.uk/guidance/make-privacy-integral
+      title: "7. Make privacy integral"
+    - path: https://www.gov.uk/guidance/share-and-reuse-technology
+      title: "8. Share, reuse and collaborate"
+    - path: https://www.gov.uk/guidance/integrate-and-adapt-technology
+      title: "9. Integrate and adapt technology"
+    - path: https://www.gov.uk/guidance/make-better-use-of-data
+      title: "10. Make better use of data"
+    - path: https://www.gov.uk/guidance/define-your-purchasing-strategy
+      title: "11. Define your purchasing strategy"
+    - path: https://www.gov.uk/guidance/make-your-technology-sustainable
+      title: "12. Make your technology sustainable"
+    # Point 13 is the Service Standard, which has it's own entry.
 related: [service-standard, cloud-first-policy, open-standards-principles]
