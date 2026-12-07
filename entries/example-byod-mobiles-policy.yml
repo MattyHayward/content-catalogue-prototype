@@ -1,5 +1,4 @@
 # Example of a policy held in this repository, to test the policy layout.
-# Its content is only a structure so far, so it stays a draft.
 id: example-byod-mobiles-policy
 title: Government Cyber Security Policy – Bring Your Own Device (BYOD) Mobiles
 short_description: When government departments and their arm's-length bodies may let staff use their own phones and tablets for lower-risk corporate data

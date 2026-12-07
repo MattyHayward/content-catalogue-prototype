@@ -128,6 +128,11 @@ def main() -> int:
         source = entry["source"]
         if source["type"] == "hosted" and not (ROOT / source["path"] / "guidance.yml").is_file():
             errors.append(f"{name}: {source['path']}/guidance.yml does not exist")
+        seen = {source["path"]}
+        for part in source.get("parts", []):
+            if part["path"] in seen:
+                errors.append(f"{name}: source part {part['path']} is listed twice, or is the source's own path")
+            seen.add(part["path"])
 
     for featured in catalogue.get("featured", []):
         if featured not in entry_ids:
