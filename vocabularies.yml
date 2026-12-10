@@ -21,45 +21,54 @@ types:
     plural: Standards
     description: Requirements that services, teams or organisations are expected to meet, and are often assessed against.
     layout: requirements
+    colour: "#1D70B8"
   principles:
     label: Principles
     plural: Principles
     description: A short set of principles to apply, without detailed requirements.
     layout: requirements
+    colour: "#0F7A52"
   policy:
     label: Policy
     plural: Policies
     description: A government position that organisations are expected to follow.
     layout: policy
+    colour: "#54319F"
   strategy:
     label: Strategy
     plural: Strategies
     description: Direction and priorities for government, with the commitments that come from them.
     layout: guide
+    colour: "#8F338E"
   guidance:
     label: Guidance
     plural: Guidance
     description: Advice on how to do something well, to apply with judgement.
     layout: guide
+    colour: "#158187"
   method:
     label: Method
     plural: Methods
     description: A way of working, followed as a sequence of steps.
     layout: steps
+    colour: "#CA357C"
   resource:
     label: Resource
     plural: Resources
     description: A collection of material to draw on, such as a design system, handbook or learning hub.
     layout: tool
+    colour: "#EC7132"
   product:
     label: Product
     plural: Products
     description: A service or platform that teams use or build on.
     layout: tool
+    colour: "#CA3434"
   blog:
     label: Blog
     description: Posts sharing news, work in progress and lessons learnt.
     layout: media
+    colour: "#858686"
 
 # How widely an entry is meant to be used, from the whole public sector to one
 # organisation.
