@@ -12,6 +12,7 @@ groups: [methods]
 scope: public-sector
 tags: [design, software-development]
 professions: [architecture, engineering, it-operations]
+status: draft
 owner:
   organisation: Government Digital Service
   team: Technology Excellence

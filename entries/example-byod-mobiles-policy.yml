@@ -12,6 +12,7 @@ groups: [rules]
 scope: government
 tags: [security]
 professions: [architecture, it-operations]
+status: draft
 owner:
   organisation: Government Cyber Unit
 applies_to: Government departments and their arm's-length bodies.
